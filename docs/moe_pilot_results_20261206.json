@@ -1,0 +1,590 @@
+{
+  "status": {
+    "status": "blocked_by_automatic_approval_review",
+    "operation": "formal training local GPU process",
+    "reason": "Unauthorized external telemetry connection; endpoint and payload not provided by review",
+    "last_completed_phase": "pilot",
+    "formal_epochs_completed": 0,
+    "resume_policy": "Do not restart GPU work without verified elimination of the rejected egress or explicit user approval; do not change proxy or bypass sandbox",
+    "charged_seconds": 948.7653976625297,
+    "remaining_seconds": 20651.23460233747
+  },
+  "experiment": "completed pilot only; no formal selected epoch or inference result",
+  "split": "validation",
+  "samples": 6000,
+  "train_examples_per_variant": 16000,
+  "optimizer_updates_per_variant": 500,
+  "seed": 42,
+  "test_used": false,
+  "validation_metrics": {
+    "D0": {
+      "accuracy": 0.949999988079071,
+      "correct": 5700,
+      "samples": 6000,
+      "macro_f1": 0.9499594143976339,
+      "class_precision": [
+        0.9527611443779108,
+        0.988681757656458,
+        0.9376285126799178,
+        0.9212239583333334
+      ],
+      "class_recall": [
+        0.9546666666666667,
+        0.99,
+        0.912,
+        0.9433333333333334
+      ],
+      "confusion": [
+        [
+          1432,
+          5,
+          41,
+          22
+        ],
+        [
+          9,
+          1485,
+          1,
+          5
+        ],
+        [
+          29,
+          9,
+          1368,
+          94
+        ],
+        [
+          33,
+          3,
+          49,
+          1415
+        ]
+      ],
+      "ce": 0.16470986604690552
+    },
+    "D1": {
+      "accuracy": 0.9509999752044678,
+      "correct": 5706,
+      "samples": 6000,
+      "macro_f1": 0.9509916851939622,
+      "class_precision": [
+        0.9565798263193053,
+        0.9893404397068621,
+        0.9318488529014844,
+        0.9263157894736842
+      ],
+      "class_recall": [
+        0.9546666666666667,
+        0.99,
+        0.9206666666666666,
+        0.9386666666666666
+      ],
+      "confusion": [
+        [
+          1432,
+          4,
+          43,
+          21
+        ],
+        [
+          9,
+          1485,
+          1,
+          5
+        ],
+        [
+          25,
+          8,
+          1381,
+          86
+        ],
+        [
+          31,
+          4,
+          57,
+          1408
+        ]
+      ],
+      "ce": 0.16508708894252777
+    },
+    "N1": {
+      "accuracy": 0.9470000267028809,
+      "correct": 5682,
+      "samples": 6000,
+      "macro_f1": 0.9469889624088929,
+      "class_precision": [
+        0.9532398129592519,
+        0.9880079946702198,
+        0.925725860904794,
+        0.9211045364891519
+      ],
+      "class_recall": [
+        0.9513333333333334,
+        0.9886666666666667,
+        0.914,
+        0.934
+      ],
+      "confusion": [
+        [
+          1427,
+          4,
+          46,
+          23
+        ],
+        [
+          12,
+          1483,
+          0,
+          5
+        ],
+        [
+          27,
+          10,
+          1371,
+          92
+        ],
+        [
+          31,
+          4,
+          64,
+          1401
+        ]
+      ],
+      "ce": 0.16757914423942566
+    },
+    "A": {
+      "accuracy": 0.9483333230018616,
+      "correct": 5690,
+      "samples": 6000,
+      "macro_f1": 0.9483493945798511,
+      "class_precision": [
+        0.9594320486815415,
+        0.9886892880904857,
+        0.9253530598520511,
+        0.9203135205747878
+      ],
+      "class_recall": [
+        0.946,
+        0.9906666666666667,
+        0.9173333333333333,
+        0.9393333333333334
+      ],
+      "confusion": [
+        [
+          1419,
+          5,
+          49,
+          27
+        ],
+        [
+          7,
+          1486,
+          2,
+          5
+        ],
+        [
+          25,
+          9,
+          1376,
+          90
+        ],
+        [
+          28,
+          3,
+          60,
+          1409
+        ]
+      ],
+      "ce": 0.16701142489910126
+    }
+  },
+  "paired_accuracy_comparisons": {
+    "A_minus_D0": {
+      "difference_pp": -0.16666667070239782,
+      "paired_bootstrap_95_percentile_ci_pp": [
+        -0.44999999999999996,
+        0.11666666666666668
+      ],
+      "correct_to_incorrect": 42,
+      "incorrect_to_correct": 32,
+      "resamples": 10000,
+      "scope": "fixed validation predictions; not training-seed uncertainty"
+    },
+    "A_minus_D1": {
+      "difference_pp": -0.26666666381061077,
+      "paired_bootstrap_95_percentile_ci_pp": [
+        -0.5166666666666666,
+        -0.03333333333333333
+      ],
+      "correct_to_incorrect": 35,
+      "incorrect_to_correct": 19,
+      "resamples": 10000,
+      "scope": "fixed validation predictions; not training-seed uncertainty"
+    },
+    "A_minus_N1": {
+      "difference_pp": 0.13333333190530539,
+      "paired_bootstrap_95_percentile_ci_pp": [
+        -0.11666666666666668,
+        0.3833333333333333
+      ],
+      "correct_to_incorrect": 26,
+      "incorrect_to_correct": 34,
+      "resamples": 10000,
+      "scope": "fixed validation predictions; not training-seed uncertainty"
+    }
+  },
+  "prepare": {
+    "all_expert_real_checkpoint_check": {
+      "samples": 32,
+      "max_abs_logit_error": 1.9073486328125e-06,
+      "predictions_equal": true
+    },
+    "router_only_pilot_validation": {
+      "accuracy": 0.9419999718666077,
+      "correct": 1413,
+      "samples": 1500,
+      "macro_f1": 0.9419037919276179,
+      "class_precision": [
+        0.9470899470899471,
+        0.984,
+        0.9203296703296703,
+        0.9164490861618799
+      ],
+      "class_recall": [
+        0.9546666666666667,
+        0.984,
+        0.8933333333333333,
+        0.936
+      ],
+      "confusion": [
+        [
+          358,
+          0,
+          12,
+          5
+        ],
+        [
+          3,
+          369,
+          1,
+          2
+        ],
+        [
+          10,
+          5,
+          335,
+          25
+        ],
+        [
+          7,
+          1,
+          16,
+          351
+        ]
+      ],
+      "ce": 0.17338716983795166
+    },
+    "moe_total_parameters": 108903952,
+    "narrow_total_parameters": 94729732,
+    "calibration_train_examples": 1024,
+    "teacher_cache_train_examples": 114000
+  },
+  "smoke": {
+    "batch_size": 32,
+    "training_precision": "bfloat16 autocast / FP32 master",
+    "records": [
+      {
+        "variant": "D1",
+        "trainable_parameters": 28346884,
+        "total_parameters": 108894724,
+        "steady_seconds_per_step": 0.1080219666667593,
+        "peak_allocated_bytes": 1714020864,
+        "finite_loss": true
+      },
+      {
+        "variant": "N1",
+        "trainable_parameters": 14181892,
+        "total_parameters": 94729732,
+        "steady_seconds_per_step": 0.08372421111238913,
+        "peak_allocated_bytes": 1379326464,
+        "finite_loss": true
+      },
+      {
+        "variant": "A",
+        "trainable_parameters": 28356112,
+        "total_parameters": 108903952,
+        "steady_seconds_per_step": 0.10414895556944732,
+        "peak_allocated_bytes": 1734168576,
+        "finite_loss": true
+      }
+    ],
+    "scope": "resource/gradient smoke; updated smoke weights discarded"
+  },
+  "pilot_gate": {
+    "moe_promoted": true,
+    "threshold": 0.929999988079071,
+    "results": {
+      "D1": {
+        "variant": "D1",
+        "phase": "pilot",
+        "best_validation": {
+          "accuracy": 0.9509999752044678,
+          "correct": 5706,
+          "samples": 6000,
+          "macro_f1": 0.9509916851939622,
+          "class_precision": [
+            0.9565798263193053,
+            0.9893404397068621,
+            0.9318488529014844,
+            0.9263157894736842
+          ],
+          "class_recall": [
+            0.9546666666666667,
+            0.99,
+            0.9206666666666666,
+            0.9386666666666666
+          ],
+          "confusion": [
+            [
+              1432,
+              4,
+              43,
+              21
+            ],
+            [
+              9,
+              1485,
+              1,
+              5
+            ],
+            [
+              25,
+              8,
+              1381,
+              86
+            ],
+            [
+              31,
+              4,
+              57,
+              1408
+            ]
+          ],
+          "ce": 0.16508708894252777
+        },
+        "selected_epoch": 1,
+        "epochs_completed": 1,
+        "collapse": false,
+        "checkpoint": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\pilot\\D1\\best.pt",
+        "test_used": false,
+        "updates": [
+          500
+        ]
+      },
+      "N1": {
+        "variant": "N1",
+        "phase": "pilot",
+        "best_validation": {
+          "accuracy": 0.9470000267028809,
+          "correct": 5682,
+          "samples": 6000,
+          "macro_f1": 0.9469889624088929,
+          "class_precision": [
+            0.9532398129592519,
+            0.9880079946702198,
+            0.925725860904794,
+            0.9211045364891519
+          ],
+          "class_recall": [
+            0.9513333333333334,
+            0.9886666666666667,
+            0.914,
+            0.934
+          ],
+          "confusion": [
+            [
+              1427,
+              4,
+              46,
+              23
+            ],
+            [
+              12,
+              1483,
+              0,
+              5
+            ],
+            [
+              27,
+              10,
+              1371,
+              92
+            ],
+            [
+              31,
+              4,
+              64,
+              1401
+            ]
+          ],
+          "ce": 0.16757914423942566
+        },
+        "selected_epoch": 1,
+        "epochs_completed": 1,
+        "collapse": false,
+        "checkpoint": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\pilot\\N1\\best.pt",
+        "test_used": false,
+        "updates": [
+          500
+        ]
+      },
+      "A": {
+        "variant": "A",
+        "phase": "pilot",
+        "best_validation": {
+          "accuracy": 0.9483333230018616,
+          "correct": 5690,
+          "samples": 6000,
+          "macro_f1": 0.9483493945798511,
+          "class_precision": [
+            0.9594320486815415,
+            0.9886892880904857,
+            0.9253530598520511,
+            0.9203135205747878
+          ],
+          "class_recall": [
+            0.946,
+            0.9906666666666667,
+            0.9173333333333333,
+            0.9393333333333334
+          ],
+          "confusion": [
+            [
+              1419,
+              5,
+              49,
+              27
+            ],
+            [
+              7,
+              1486,
+              2,
+              5
+            ],
+            [
+              25,
+              9,
+              1376,
+              90
+            ],
+            [
+              28,
+              3,
+              60,
+              1409
+            ]
+          ],
+          "ce": 0.16701142489910126
+        },
+        "selected_epoch": 1,
+        "epochs_completed": 1,
+        "collapse": false,
+        "checkpoint": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\pilot\\A\\best.pt",
+        "test_used": false,
+        "updates": [
+          500
+        ]
+      }
+    }
+  },
+  "checkpoints": {
+    "D1": {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\pilot\\D1\\best.pt",
+      "sha256": "b25b33079b658ebf6768054d480cf3637462cdc04e561280e7c5f70552f38ff8"
+    },
+    "N1": {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\pilot\\N1\\best.pt",
+      "sha256": "3aa80a04fbe88f5001f4ae380f017993cb8cf1e8dd7ad6faa912e027b7405143"
+    },
+    "A": {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\pilot\\A\\best.pt",
+      "sha256": "f504af18e6c922d277a9eee134efb7cf12afb3c8644f5ae4cc1516032e862c95"
+    }
+  },
+  "last_training_50_step_load": [
+    [
+      0.5244858264923096,
+      0.47551414370536804
+    ],
+    [
+      0.2857449948787689,
+      0.7142547965049744
+    ],
+    [
+      0.20757201313972473,
+      0.7924279570579529
+    ],
+    [
+      0.6208828091621399,
+      0.37911713123321533
+    ],
+    [
+      0.6984130144119263,
+      0.3015870153903961
+    ],
+    [
+      0.4716324508190155,
+      0.5283675789833069
+    ]
+  ],
+  "minimum_50_step_expert_fraction": 0.06616698950529099,
+  "flops_formula": {
+    "dense": 22347257856,
+    "moe": 18725738496.0,
+    "narrow": 18723379200.0,
+    "moe_reduction": 0.16205654328312413,
+    "scope": "T128 fixed padding; MAC=2; loop ideal actual matrix shapes; NOT measured runtime/GPU profiler; dispatch elementwise excluded"
+  },
+  "budget": {
+    "charged_seconds": 948.7653976625297,
+    "jobs": [
+      {
+        "phase": "prepare",
+        "seconds": 239.35436689999187,
+        "ok": true,
+        "error": null
+      },
+      {
+        "phase": "smoke",
+        "seconds": 8.593190299987327,
+        "ok": true,
+        "error": null
+      },
+      {
+        "phase": "pilot",
+        "seconds": 239.78587020002306,
+        "ok": true,
+        "error": null
+      },
+      {
+        "phase": "selected_interrupted",
+        "seconds": 167.00587248802185,
+        "ok": false,
+        "error": "Host auto-review terminated external telemetry attempt; no epoch checkpoint; conservatively charged until verified process exit and recovery",
+        "recovery": "offline flags plus socket audit guard before all ML imports"
+      },
+      {
+        "phase": "selected_offline_interrupted",
+        "seconds": 294.0260977745056,
+        "ok": false,
+        "error": "Host auto-review still rejected external telemetry despite offline flags and Python socket guard; process verified absent; no further training retries",
+        "recovery": "No epoch saved; conservatively charge wall time until process absence verified; preserve marker and block execution"
+      }
+    ]
+  },
+  "identities": {
+    "source_checkpoint_sha256": "7296eb9a7f76696c2ae2324423bd9d3a4757582ab424db810be3fe0ba6256c86",
+    "source_data_sha256": "31637f626bbe00cd42666cf75af27cc82b14d6f36cb419cff5332d85e4589ac8",
+    "train_manifest_sha256": "1c3ebe55a617b18a639f3a39d5a6fb1aad1e3e8bc147815902da3fe268f186f4"
+  }
+}

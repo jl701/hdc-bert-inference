@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hdc-direct-cls-vllm"
+version = "0.1.0"
+description = "Source-checked, not yet GPU-validated direct-CLS BERT adapter"
+requires-python = ">=3.11"
+
+[project.entry-points."vllm.general_plugins"]
+hdc_direct_cls = "vllm_stage2:register"
+
+[tool.setuptools]
+packages = ["vllm_stage2"]
+package-dir = {vllm_stage2 = "."}

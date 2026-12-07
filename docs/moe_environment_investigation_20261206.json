@@ -1,0 +1,43 @@
+{
+  "time": "2026-12-06T13:29:47.010519+08:00",
+  "scope": "CPU-only import diagnostics, no dataset/checkpoint loaded, no training, no live telemetry request",
+  "cuda_initialized": false,
+  "python_executable": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\.venv\\Scripts\\python.exe",
+  "versions": {
+    "torch": "2.10.0+cu128",
+    "transformers": "4.57.6",
+    "huggingface_hub": "0.36.0"
+  },
+  "effective_flags": {
+    "HF_HUB_OFFLINE": true,
+    "HF_HUB_DISABLE_TELEMETRY": true
+  },
+  "imported_network_candidates": {
+    "hf_xet": false,
+    "grpc": false,
+    "wandb": false,
+    "sentry_sdk": false,
+    "opentelemetry": false,
+    "requests": true,
+    "httpx": false
+  },
+  "hf_telemetry_thread_exists": false,
+  "hf_telemetry_queue_size": 0,
+  "training_sources_unchanged": true,
+  "limitation": "No conclusion about original denied endpoint/payload, native CUDA DLLs, host process or delayed runtime behavior",
+  "actual_native_python": "C:/Users/10537/miniconda3/python.exe",
+  "powershell_profiles_present": 0,
+  "sitecustomize_present": false,
+  "usercustomize_present": false,
+  "tool_is_administrator": false,
+  "cim_firewall_query": "Access to a CIM resource was not available to the client",
+  "com_firewall_query": "E_ACCESSDENIED 0x80070005",
+  "actual_denied_destination": null,
+  "actual_denied_payload": null,
+  "actual_denied_component": null,
+  "gpu_job_seconds_added_in_this_investigation": 0,
+  "remaining_gpu_seconds": 20651.23460233747,
+  "readable_host_log_scope": "Persisted main SQLite database only, original training time window; no matching denial metadata; current desktop log files empty",
+  "local_manual_plan": "docs/moe_local_offline_run_20261206.md",
+  "training_restarted": false
+}

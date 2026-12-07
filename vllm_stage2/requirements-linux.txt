@@ -1,0 +1,4 @@
+# Separate Linux environment only. Source compatibility checked; not installed
+# or benchmarked in the current Windows project. Resolve and freeze the complete
+# dependency lock before any Linux experiment; never modify the training venv.
+vllm==0.33.0

@@ -1,0 +1,183 @@
+{
+  "threshold": 0.939999988079071,
+  "results": {
+    "D1": {
+      "variant": "D1",
+      "phase": "selected",
+      "best_validation": {
+        "accuracy": 0.9505000114440918,
+        "correct": 5703,
+        "samples": 6000,
+        "macro_f1": 0.950499205492066,
+        "class_precision": [
+          0.958922558922559,
+          0.988681757656458,
+          0.9359673024523161,
+          0.919093851132686
+        ],
+        "class_recall": [
+          0.9493333333333334,
+          0.99,
+          0.916,
+          0.9466666666666667
+        ],
+        "confusion": [
+          [
+            1424,
+            5,
+            41,
+            30
+          ],
+          [
+            9,
+            1485,
+            1,
+            5
+          ],
+          [
+            27,
+            9,
+            1374,
+            90
+          ],
+          [
+            25,
+            3,
+            52,
+            1420
+          ]
+        ],
+        "ce": 0.1639428436756134
+      },
+      "selected_epoch": 2,
+      "epochs_completed": 3,
+      "collapse": false,
+      "checkpoint": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\selected\\D1\\best.pt",
+      "test_used": false,
+      "updates": [
+        3563,
+        3563,
+        3563
+      ]
+    },
+    "N1": {
+      "variant": "N1",
+      "phase": "selected",
+      "best_validation": {
+        "accuracy": 0.949999988079071,
+        "correct": 5700,
+        "samples": 6000,
+        "macro_f1": 0.9499906440117326,
+        "class_precision": [
+          0.9582772543741588,
+          0.988031914893617,
+          0.9316181448882871,
+          0.9223744292237442
+        ],
+        "class_recall": [
+          0.9493333333333334,
+          0.9906666666666667,
+          0.9173333333333333,
+          0.9426666666666667
+        ],
+        "confusion": [
+          [
+            1424,
+            5,
+            44,
+            27
+          ],
+          [
+            9,
+            1486,
+            0,
+            5
+          ],
+          [
+            28,
+            9,
+            1376,
+            87
+          ],
+          [
+            25,
+            4,
+            57,
+            1414
+          ]
+        ],
+        "ce": 0.16670025885105133
+      },
+      "selected_epoch": 1,
+      "epochs_completed": 3,
+      "collapse": false,
+      "checkpoint": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\selected\\N1\\best.pt",
+      "test_used": false,
+      "updates": [
+        3563,
+        3563,
+        3563
+      ]
+    },
+    "A": {
+      "variant": "A",
+      "phase": "selected",
+      "best_validation": {
+        "accuracy": 0.9514999985694885,
+        "correct": 5709,
+        "samples": 6000,
+        "macro_f1": 0.9514616304365302,
+        "class_precision": [
+          0.9615902964959568,
+          0.986728599867286,
+          0.9389155799588195,
+          0.9194587628865979
+        ],
+        "class_recall": [
+          0.9513333333333334,
+          0.9913333333333333,
+          0.912,
+          0.9513333333333334
+        ],
+        "confusion": [
+          [
+            1427,
+            6,
+            42,
+            25
+          ],
+          [
+            7,
+            1487,
+            1,
+            5
+          ],
+          [
+            26,
+            11,
+            1368,
+            95
+          ],
+          [
+            24,
+            3,
+            46,
+            1427
+          ]
+        ],
+        "ce": 0.16286113858222961
+      },
+      "selected_epoch": 2,
+      "epochs_completed": 3,
+      "collapse": false,
+      "checkpoint": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\selected\\A\\best.pt",
+      "test_used": false,
+      "updates": [
+        3563,
+        3563,
+        3563
+      ]
+    }
+  },
+  "moe_quality_goal_met": true
+}

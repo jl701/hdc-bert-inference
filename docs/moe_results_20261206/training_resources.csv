@@ -1,0 +1,4 @@
+variant,samples,sampled_device_memory_max_mib,mean_device_utilization_pct,mean_device_power_w,sampled_temperature_max_c
+D1,119,1985.0,95.05882352941177,53.974621848739496,83.0
+N1,96,1613.0,94.5,55.888020833333336,82.0
+A,115,1959.0,89.5304347826087,55.26843478260869,82.0

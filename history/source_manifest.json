@@ -1,0 +1,2154 @@
+{
+  "source_commit": "4ce99c0dcd1ac999a32bfdc79ae4476c01610431",
+  "source_tree": "50b0ba9c08dee437d38ddd78c37eaa744d133b48",
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "sha": "4afadfcd584abac68345a2c2638c191cd53d8ae5",
+      "size": 1455
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "sha": "eb59df9e2820599e96e621bfc85ce8b09e7c0fec",
+      "size": 9924
+    },
+    {
+      "path": "benchmarks/README.md",
+      "mode": "100644",
+      "sha": "fdff4f1c570a5a15dd1c55c2b508d496254566ec",
+      "size": 4096
+    },
+    {
+      "path": "benchmarks/__init__.py",
+      "mode": "100644",
+      "sha": "8a93a097be51655d091931bd7d778c2c431a3ad9",
+      "size": 60
+    },
+    {
+      "path": "benchmarks/analyze_padding_compute.py",
+      "mode": "100644",
+      "sha": "0c644feac9444046d0de9fa1660df195bd80d5cc",
+      "size": 11391
+    },
+    {
+      "path": "benchmarks/audit_comparator_results.py",
+      "mode": "100644",
+      "sha": "5e56508b81ef929a7f8de724126837d3b76cadfc",
+      "size": 24679
+    },
+    {
+      "path": "benchmarks/batched_query.py",
+      "mode": "100644",
+      "sha": "8cd79c2da534ea63fb3fdb7570bbd3e89a73a573",
+      "size": 6668
+    },
+    {
+      "path": "benchmarks/build_comparator_report.py",
+      "mode": "100644",
+      "sha": "a2211c912ad0560b10a757689e3750e63f1c886a",
+      "size": 39658
+    },
+    {
+      "path": "benchmarks/build_latency_report.py",
+      "mode": "100644",
+      "sha": "231490c04c7490245e493bb0b0b8ded262229edc",
+      "size": 32938
+    },
+    {
+      "path": "benchmarks/comparator_runtime.py",
+      "mode": "100644",
+      "sha": "437a8783a4a86976e8aa133ad23fc4a67d7f9bef",
+      "size": 4987
+    },
+    {
+      "path": "benchmarks/compare_baselines.py",
+      "mode": "100644",
+      "sha": "0c9ab6bc1d0b739979c605d6d7894b46790fd269",
+      "size": 18882
+    },
+    {
+      "path": "benchmarks/diagnose_moe_environment.py",
+      "mode": "100644",
+      "sha": "8e0cf58c7fc097f38b6282ded7e278bb300fa247",
+      "size": 3233
+    },
+    {
+      "path": "benchmarks/hdc_runtime.py",
+      "mode": "100644",
+      "sha": "bd602047b3f3807704f128079d8442de727ff63d",
+      "size": 13267
+    },
+    {
+      "path": "benchmarks/local_moe.py",
+      "mode": "100644",
+      "sha": "1399cd64dc0c5c7032029a7016ad9c50f075ef6e",
+      "size": 17594
+    },
+    {
+      "path": "benchmarks/measure_latency.py",
+      "mode": "100644",
+      "sha": "26a7b46f6044130ec9a2a1e1d1cb9198e4c60fd9",
+      "size": 30679
+    },
+    {
+      "path": "benchmarks/measure_moe.py",
+      "mode": "100644",
+      "sha": "f710c8af02d01aca0cf033d1a2dbd486bb2512d2",
+      "size": 21507
+    },
+    {
+      "path": "benchmarks/measure_moe_graphs.py",
+      "mode": "100644",
+      "sha": "50239e24fbae89bdafeefd82e952f94c6701569a",
+      "size": 15640
+    },
+    {
+      "path": "benchmarks/moe_conversion.py",
+      "mode": "100644",
+      "sha": "3ae18792d73d5cc021002fa672b94dabcf189348",
+      "size": 12916
+    },
+    {
+      "path": "benchmarks/moe_dispatch.py",
+      "mode": "100644",
+      "sha": "c0b8e04e5cfe9f1d18cac7085fba270157407674",
+      "size": 3032
+    },
+    {
+      "path": "benchmarks/moe_flops.py",
+      "mode": "100644",
+      "sha": "2a499d03f5f8be3ceb13f71c1f1f2294d62b39a8",
+      "size": 3638
+    },
+    {
+      "path": "benchmarks/moe_inference_dispatch.py",
+      "mode": "100644",
+      "sha": "153bfede0c1e59f5965e1dae844dd2dacc40151c",
+      "size": 2034
+    },
+    {
+      "path": "benchmarks/moe_process_entry.py",
+      "mode": "100644",
+      "sha": "444b2a4b0ea70bed7a432924ca3add3d159cc43d",
+      "size": 1080
+    },
+    {
+      "path": "benchmarks/moe_process_run.py",
+      "mode": "100644",
+      "sha": "3c20b74f3444d2e4165dc81742e992f2e8b2d1f5",
+      "size": 5397
+    },
+    {
+      "path": "benchmarks/moe_process_setup.py",
+      "mode": "100644",
+      "sha": "d7fd31536a498ba2eb933c35a3222fb6ee873632",
+      "size": 10268
+    },
+    {
+      "path": "benchmarks/moe_protocol.py",
+      "mode": "100644",
+      "sha": "819db3b1907029357f7ffb93ddfd31003a9dc200",
+      "size": 7823
+    },
+    {
+      "path": "benchmarks/moe_wfp.py",
+      "mode": "100644",
+      "sha": "c3c8f883976a8736dee2b3e43c7d7d7cb497b163",
+      "size": 12816
+    },
+    {
+      "path": "benchmarks/profile_latency.py",
+      "mode": "100644",
+      "sha": "6b27826d5f64cc3f13eafef2b467ba682a4f753a",
+      "size": 15699
+    },
+    {
+      "path": "benchmarks/profile_moe.py",
+      "mode": "100644",
+      "sha": "aafd4ad7c2ce7ed13599fbe338fe83e3f4442e50",
+      "size": 10426
+    },
+    {
+      "path": "benchmarks/report_moe.py",
+      "mode": "100644",
+      "sha": "bb48fbaa1b5581e1b369f44521d406d94c7d011a",
+      "size": 29621
+    },
+    {
+      "path": "benchmarks/run_experiment.py",
+      "mode": "100644",
+      "sha": "46fbc94ddd0f6026ada1236519e0524766507d86",
+      "size": 19811
+    },
+    {
+      "path": "benchmarks/run_offline.py",
+      "mode": "100644",
+      "sha": "de9f4976932168f8b87959ca6a7a5d3f8abd84b2",
+      "size": 3348
+    },
+    {
+      "path": "benchmarks/run_pipeline.py",
+      "mode": "100644",
+      "sha": "9e58fa272bb47bdbe979ba1a1f3ff0e5779f7a41",
+      "size": 1729
+    },
+    {
+      "path": "benchmarks/stage2_backends.py",
+      "mode": "100644",
+      "sha": "6a5f3017316bd54de73dfd0173619c63553ee039",
+      "size": 24758
+    },
+    {
+      "path": "benchmarks/stage2_common.py",
+      "mode": "100644",
+      "sha": "234f4d411810ccd9fa39c0fe8ef72c2749a82a86",
+      "size": 2928
+    },
+    {
+      "path": "benchmarks/stage2_e4_pilot.py",
+      "mode": "100644",
+      "sha": "74cb445cc68027e0b0ca6f7e2cc36bc5c6dcffa6",
+      "size": 25227
+    },
+    {
+      "path": "benchmarks/stage2_engines.py",
+      "mode": "100644",
+      "sha": "0bb04b4bca35d51e1446e97af200492b4ef36482",
+      "size": 11552
+    },
+    {
+      "path": "benchmarks/stage2_entry.py",
+      "mode": "100644",
+      "sha": "185c170477d2ea107f0115a8439a99a73d769919",
+      "size": 3265
+    },
+    {
+      "path": "benchmarks/stage2_evaluate.py",
+      "mode": "100644",
+      "sha": "deb74dbcbcd89424c0ca6398c6ebb0507cb1d1d6",
+      "size": 5213
+    },
+    {
+      "path": "benchmarks/stage2_export.py",
+      "mode": "100644",
+      "sha": "72cc286101b866d7b80ebbd75c72c2fef8bf5aea",
+      "size": 9404
+    },
+    {
+      "path": "benchmarks/stage2_freeze.py",
+      "mode": "100644",
+      "sha": "55a526e1f41a57649eeb773086647ab6dfe82017",
+      "size": 4543
+    },
+    {
+      "path": "benchmarks/stage2_micro.py",
+      "mode": "100644",
+      "sha": "679c119013e2e36deb080242018a36c5b4263616",
+      "size": 11162
+    },
+    {
+      "path": "benchmarks/stage2_moe_full.py",
+      "mode": "100644",
+      "sha": "b6bff723ef9c03d4e2819b3e8843ca35ccb9dc85",
+      "size": 6213
+    },
+    {
+      "path": "benchmarks/stage2_moe_kernels.py",
+      "mode": "100644",
+      "sha": "cc53c5ed0c32994254f433be2dd2be5810f7bf35",
+      "size": 17702
+    },
+    {
+      "path": "benchmarks/stage2_quantization.py",
+      "mode": "100644",
+      "sha": "eba6ca20fe9237c31b61c2840748b4a2b9b56519",
+      "size": 26283
+    },
+    {
+      "path": "benchmarks/stage2_report.py",
+      "mode": "100644",
+      "sha": "e0e24bd65c42b6a0528e23bdd85ffba4fddf7b85",
+      "size": 50788
+    },
+    {
+      "path": "benchmarks/stage2_worker.py",
+      "mode": "100644",
+      "sha": "b99b380f7bb639cc318dedb5ebf6e37b73896e11",
+      "size": 7450
+    },
+    {
+      "path": "benchmarks/summarize_moe_pilot.py",
+      "mode": "100644",
+      "sha": "3138e32ce01826a10160584d8526e00f86efe241",
+      "size": 4129
+    },
+    {
+      "path": "benchmarks/train_comparators.py",
+      "mode": "100644",
+      "sha": "37bae29d61871145c2f28aef27fcd8800da28595",
+      "size": 20345
+    },
+    {
+      "path": "benchmarks/train_moe.py",
+      "mode": "100644",
+      "sha": "4bead04a83d77e684377b33cdbd0263098b3f893",
+      "size": 11495
+    },
+    {
+      "path": "configs/bert_baseline_agnews.yaml",
+      "mode": "100644",
+      "sha": "ab798c3efecd30d1f6439657288d58f03074f5e5",
+      "size": 259
+    },
+    {
+      "path": "configs/bert_baseline_imdb.yaml",
+      "mode": "100644",
+      "sha": "646d05e1df2ad1d50536b98f3bccbca4b59320ff",
+      "size": 255
+    },
+    {
+      "path": "configs/comparator_audit_20261109.json",
+      "mode": "100644",
+      "sha": "fadd871d11d8a6445f95243b5637eea59edc192a",
+      "size": 859
+    },
+    {
+      "path": "configs/deebert_agnews.yaml",
+      "mode": "100644",
+      "sha": "d9f10c6fb7a338ab222d6f4cb58f8314ae2efce3",
+      "size": 516
+    },
+    {
+      "path": "configs/deebert_imdb.yaml",
+      "mode": "100644",
+      "sha": "ed60d9f957be18d45057f9149addaf83a78f5350",
+      "size": 512
+    },
+    {
+      "path": "configs/hdc_agnews.yaml",
+      "mode": "100644",
+      "sha": "36427b2cbee14a2aff227300147dcc0f3eafc38d",
+      "size": 1062
+    },
+    {
+      "path": "configs/hdc_imdb.yaml",
+      "mode": "100644",
+      "sha": "e58c2299021250d38f5b6602e11702cf713e8198",
+      "size": 1064
+    },
+    {
+      "path": "configs/latency_20261108.json",
+      "mode": "100644",
+      "sha": "830526e743c025f9693e98a32f2f6d622f841b97",
+      "size": 1297
+    },
+    {
+      "path": "configs/moe_agnews_20261205.json",
+      "mode": "100644",
+      "sha": "6b37c03c1eb0eccb330f663c3746fe24618358ee",
+      "size": 1342
+    },
+    {
+      "path": "configs/router_tuning_agnews.yaml",
+      "mode": "100644",
+      "sha": "7dc7357a4e5b5eafa427e44a7dadda501c29f32a",
+      "size": 867
+    },
+    {
+      "path": "configs/router_tuning_imdb.yaml",
+      "mode": "100644",
+      "sha": "95dd8f261e0590eae649c451cfd217431807862e",
+      "size": 862
+    },
+    {
+      "path": "configs/stage2_20261207.json",
+      "mode": "100644",
+      "sha": "0b5b8678ed357259c63ec187e6bd91fe4f86e20f",
+      "size": 1367
+    },
+    {
+      "path": "configs/stage2_e4_pilot_20261207.json",
+      "mode": "100644",
+      "sha": "bd7726e41514ec571b84587f5104a46d25a8f86f",
+      "size": 1243
+    },
+    {
+      "path": "data.py",
+      "mode": "100644",
+      "sha": "6b7b34eec193ec84e47977161be3d555252a9cdf",
+      "size": 3333
+    },
+    {
+      "path": "docs/comparator_audit_20261109.md",
+      "mode": "100644",
+      "sha": "f19729aa1989aa0f2d3b71517028f1188f332af2",
+      "size": 20583
+    },
+    {
+      "path": "docs/comparator_results_20261109.json",
+      "mode": "100644",
+      "sha": "de8ce764071c5ce5afb59d9f2438a1d20ef7b89b",
+      "size": 42688
+    },
+    {
+      "path": "docs/fixed_parameter_moe_plan_20261205.md",
+      "mode": "100644",
+      "sha": "6d6b65ac49ff99a8303970fb02b62685a58a1a7d",
+      "size": 42368
+    },
+    {
+      "path": "docs/latency_experiment_20261108.md",
+      "mode": "100644",
+      "sha": "ba6e1b67aac93650be1904cc4a93865b472d8ad9",
+      "size": 14752
+    },
+    {
+      "path": "docs/latency_results_20261108.json",
+      "mode": "100644",
+      "sha": "0fa9891f6ceecc3d00ce05a81dffd9bbc338d0a1",
+      "size": 9564
+    },
+    {
+      "path": "docs/moe_backend_notes_20261206.md",
+      "mode": "100644",
+      "sha": "0a2842500ee9b4c3a42e5034f774aeec1bd0f81e",
+      "size": 4972
+    },
+    {
+      "path": "docs/moe_cuda_graph_plan_20261206.md",
+      "mode": "100644",
+      "sha": "085a3a885f7f6ddbc71ed64caeee01e3f7cfc629",
+      "size": 4932
+    },
+    {
+      "path": "docs/moe_environment_interference_20261206.md",
+      "mode": "100644",
+      "sha": "2c6abf51a3df7ef17ea9cb418698da4b089e15c9",
+      "size": 4519
+    },
+    {
+      "path": "docs/moe_environment_investigation_20261206.json",
+      "mode": "100644",
+      "sha": "3bc749b8711fac91b37417fb3f4051a05a127410",
+      "size": 1725
+    },
+    {
+      "path": "docs/moe_environment_investigation_20261206.md",
+      "mode": "100644",
+      "sha": "d2b5c0c44375cf67aebafac39b87992d53d51aaf",
+      "size": 7634
+    },
+    {
+      "path": "docs/moe_execution_log_20261205.md",
+      "mode": "100644",
+      "sha": "cf8f8cee75286fceb110e907fc4a07895f16e39c",
+      "size": 22708
+    },
+    {
+      "path": "docs/moe_formal_inference_results_20261206.md",
+      "mode": "100644",
+      "sha": "c6cea01dbf6a8b1a983a53b6bda14fed3180bc7a",
+      "size": 30369
+    },
+    {
+      "path": "docs/moe_formal_results_20261206.json",
+      "mode": "100644",
+      "sha": "d78e03c935bd868ded504c73b8a70c911ae98584",
+      "size": 3812
+    },
+    {
+      "path": "docs/moe_inventory_20261205.json",
+      "mode": "100644",
+      "sha": "d9eef7e2d6000796a0251348cd3f84474dcf0ce4",
+      "size": 26851
+    },
+    {
+      "path": "docs/moe_local_asset_manifest_20261206.json",
+      "mode": "100644",
+      "sha": "36534ae91ce8e4a237bbcb2f4d8249043e943515",
+      "size": 1635
+    },
+    {
+      "path": "docs/moe_local_offline_run_20261206.md",
+      "mode": "100644",
+      "sha": "25cc79eaff4e05fee1f9a0b606c313c277aba8ca",
+      "size": 7452
+    },
+    {
+      "path": "docs/moe_pilot_results_20261206.json",
+      "mode": "100644",
+      "sha": "ac031798845df5ab660171055034755a95402cbf",
+      "size": 14149
+    },
+    {
+      "path": "docs/moe_pilot_results_20261206.md",
+      "mode": "100644",
+      "sha": "693796deae54b40a8379e21a1889c5cb0ad7fb3e",
+      "size": 9192
+    },
+    {
+      "path": "docs/moe_powershell_telemetry_20261206.md",
+      "mode": "100644",
+      "sha": "ecf35c5e7293571650572342685d023ae65abe0d",
+      "size": 6303
+    },
+    {
+      "path": "docs/moe_process_isolation_20261206.md",
+      "mode": "100644",
+      "sha": "cb621d809b6444b88f7cc8bade3e3c244dab7462",
+      "size": 9346
+    },
+    {
+      "path": "docs/moe_results_20261206/bulk_aggregate.csv",
+      "mode": "100644",
+      "sha": "9d5d3ae8203dbd8080f5c7605f990f918b55cc81",
+      "size": 1064
+    },
+    {
+      "path": "docs/moe_results_20261206/confirmation_aggregate.csv",
+      "mode": "100644",
+      "sha": "a6469843cd20a91ab5031d5606fde154c796741e",
+      "size": 1851
+    },
+    {
+      "path": "docs/moe_results_20261206/cuda_graphs_aggregate.csv",
+      "mode": "100644",
+      "sha": "9dad699ce2820fa639bc814a43275168b2e754d0",
+      "size": 1633
+    },
+    {
+      "path": "docs/moe_results_20261206/evidence.json",
+      "mode": "100644",
+      "sha": "f1049efdd0d1c6876490aa947b84e4320cf382f6",
+      "size": 306267
+    },
+    {
+      "path": "docs/moe_results_20261206/expert_load_curves.csv",
+      "mode": "100644",
+      "sha": "db3590403edd94b1fd3150e7b7ce34108a513894",
+      "size": 91676
+    },
+    {
+      "path": "docs/moe_results_20261206/inference_environment.csv",
+      "mode": "100644",
+      "sha": "4257e4e07d6c4487ac9ac0d7eaf85d07b674fefc",
+      "size": 761
+    },
+    {
+      "path": "docs/moe_results_20261206/inference_environment.json",
+      "mode": "100644",
+      "sha": "442b5c80a6792a61378b9bbbd9f8edf30bca7df2",
+      "size": 2236
+    },
+    {
+      "path": "docs/moe_results_20261206/inference_latency.png",
+      "mode": "100644",
+      "sha": "705bcd99e579e2a487ef3d2438c9141254e6d1be",
+      "size": 127284
+    },
+    {
+      "path": "docs/moe_results_20261206/inference_latency.svg",
+      "mode": "100644",
+      "sha": "b370b1824da7b356bf77bca030c6195d87b77bc9",
+      "size": 132676
+    },
+    {
+      "path": "docs/moe_results_20261206/operator_diagnostics.csv",
+      "mode": "100644",
+      "sha": "098136bcb1f17c1026e3f3c711596f1ca2851ead",
+      "size": 2087
+    },
+    {
+      "path": "docs/moe_results_20261206/results.md",
+      "mode": "100644",
+      "sha": "1b8abb3400ba01b60ab5feaa3b488bf0f751bd47",
+      "size": 20343
+    },
+    {
+      "path": "docs/moe_results_20261206/screen_aggregate.csv",
+      "mode": "100644",
+      "sha": "51b916ca1f66e81bba8f6c5e72cfd9f1734fe329",
+      "size": 6134
+    },
+    {
+      "path": "docs/moe_results_20261206/sensitivity_aggregate.csv",
+      "mode": "100644",
+      "sha": "2ee1e79ec7d5e7c161df2c82eb84567722ca751f",
+      "size": 3119
+    },
+    {
+      "path": "docs/moe_results_20261206/training_curves.csv",
+      "mode": "100644",
+      "sha": "1ab07fc5f96f4b79e69eb3db506e02a0bb9f66c0",
+      "size": 65802
+    },
+    {
+      "path": "docs/moe_results_20261206/training_curves.png",
+      "mode": "100644",
+      "sha": "d6ba9e04885821b854e45cb7e537f8c3ed99f6f0",
+      "size": 337681
+    },
+    {
+      "path": "docs/moe_results_20261206/training_curves.svg",
+      "mode": "100644",
+      "sha": "f73fc6ab74f2f9b052cafde68e91f89984b0b1c3",
+      "size": 139194
+    },
+    {
+      "path": "docs/moe_results_20261206/training_resources.csv",
+      "mode": "100644",
+      "sha": "d38323b7e6ab072dabb54143c42f4d82ca30e1f7",
+      "size": 271
+    },
+    {
+      "path": "docs/moe_results_20261206/validation_curves.csv",
+      "mode": "100644",
+      "sha": "de255daad4ea4dfb0019fefc5b746b9c661bb278",
+      "size": 845
+    },
+    {
+      "path": "docs/router_code_audit_20261109.md",
+      "mode": "100644",
+      "sha": "782bdeaa1c18472b61c476f2b29c9155ab4b971b",
+      "size": 8084
+    },
+    {
+      "path": "docs/stage2_engine_results_20261207.csv",
+      "mode": "100644",
+      "sha": "05aaaf32c32131194ffbd2f821ffb78ff9d7c8b1",
+      "size": 8143
+    },
+    {
+      "path": "docs/stage2_environment_20261207.md",
+      "mode": "100644",
+      "sha": "5c3e414d83123d394578070e237c80a3dbcbdf0c",
+      "size": 10294
+    },
+    {
+      "path": "docs/stage2_figures/engine_latency.png",
+      "mode": "100644",
+      "sha": "023ccf7ec4fa42e6fb064059b4451d892112f0b8",
+      "size": 112803
+    },
+    {
+      "path": "docs/stage2_figures/service_scaling.png",
+      "mode": "100644",
+      "sha": "c3fd40954b0f44c6a0055dd031fd2cc31de708af",
+      "size": 147510
+    },
+    {
+      "path": "docs/stage2_interview_evidence_20261207.md",
+      "mode": "100644",
+      "sha": "52a528ce956ef12e2ac7ca7469a3815434fea7fd",
+      "size": 6775
+    },
+    {
+      "path": "docs/stage2_kernel_feasibility_20261207.md",
+      "mode": "100644",
+      "sha": "0a0eaf1ca80ca660c8d34e9faf100e6c393a4732",
+      "size": 14399
+    },
+    {
+      "path": "docs/stage2_length_results_20261207.csv",
+      "mode": "100644",
+      "sha": "8dc2f987750c94e551cccc6cc4a9ece8c5111e8b",
+      "size": 7693
+    },
+    {
+      "path": "docs/stage2_reproduction_20261207.md",
+      "mode": "100644",
+      "sha": "7df2b6274c22ed13555e2bc86594e51addfdf541",
+      "size": 7810
+    },
+    {
+      "path": "docs/stage2_results_20261207.json",
+      "mode": "100644",
+      "sha": "6a7750e0803fd73cba469fab005580f0ee4650a7",
+      "size": 261819
+    },
+    {
+      "path": "docs/stage2_results_20261207.md",
+      "mode": "100644",
+      "sha": "490bbe0ffd543a672081879653d93314af55be3b",
+      "size": 26785
+    },
+    {
+      "path": "docs/stage2_service_results_20261207.csv",
+      "mode": "100644",
+      "sha": "868b51af48a7fde124a04699c3aa20817c2576bf",
+      "size": 7280
+    },
+    {
+      "path": "docs/stage2_vllm_compatibility_20261207.md",
+      "mode": "100644",
+      "sha": "a7dd9d8e1fec1cc2c7b2a865a9e986c1d748be17",
+      "size": 4893
+    },
+    {
+      "path": "eval.py",
+      "mode": "100644",
+      "sha": "3257f3a719a1abafb7a1145ba8647b85b89aff5a",
+      "size": 11413
+    },
+    {
+      "path": "eval_pareto_deebert.py",
+      "mode": "100644",
+      "sha": "e8598e993e3ecf12b4c8c14060757c34eed49831",
+      "size": 3096
+    },
+    {
+      "path": "eval_pareto_hdcbert.py",
+      "mode": "100644",
+      "sha": "1247003c579f9908d28fd2fa7056603a16faed07",
+      "size": 4625
+    },
+    {
+      "path": "eval_pareto_routerbert.py",
+      "mode": "100644",
+      "sha": "5f33e08e60b73ed549c17e81bd20d7b6cf1ad0b5",
+      "size": 3953
+    },
+    {
+      "path": "experiments/README.md",
+      "mode": "100644",
+      "sha": "6ae5dfae4ed888976068630549aa7c3b1e596c09",
+      "size": 14269
+    },
+    {
+      "path": "experiments/__init__.py",
+      "mode": "100644",
+      "sha": "417b5bb2af58cad10cdbe7a462d2cc8e35122ae9",
+      "size": 42
+    },
+    {
+      "path": "experiments/baseline/agnews/123_densebert.log",
+      "mode": "100644",
+      "sha": "466d04142d13563cefe0ad1a57b15f95007cf293",
+      "size": 642
+    },
+    {
+      "path": "experiments/baseline/agnews/123_densebert_results.json",
+      "mode": "100644",
+      "sha": "936b3541e06f0baf453988aeb1e295d7b2fc64a7",
+      "size": 754
+    },
+    {
+      "path": "experiments/baseline/agnews/42_densebert.log",
+      "mode": "100644",
+      "sha": "0f84d6baef399329099c628330d36962eb94e147",
+      "size": 642
+    },
+    {
+      "path": "experiments/baseline/agnews/42_densebert_results.json",
+      "mode": "100644",
+      "sha": "2b0ffcdbebe0dbe5c6808155c7bff46f41258e46",
+      "size": 752
+    },
+    {
+      "path": "experiments/baseline/agnews/456_densebert.log",
+      "mode": "100644",
+      "sha": "0d29e024dd9e49a08533995a1a7b7249530bd479",
+      "size": 642
+    },
+    {
+      "path": "experiments/baseline/agnews/456_densebert_results.json",
+      "mode": "100644",
+      "sha": "2c46106de7ca89172a8b8b4e8d0635f051afa4a1",
+      "size": 752
+    },
+    {
+      "path": "experiments/baseline/imdb/123_densebert.log",
+      "mode": "100644",
+      "sha": "fd7dc394e8df5b1e307db1e0b486dae2173238f5",
+      "size": 641
+    },
+    {
+      "path": "experiments/baseline/imdb/123_densebert_results.json",
+      "mode": "100644",
+      "sha": "1b4fae244b002845bddeb379bb728b0aa7eb46bd",
+      "size": 701
+    },
+    {
+      "path": "experiments/baseline/imdb/42_densebert.log",
+      "mode": "100644",
+      "sha": "c3d85c3d5d650e0b3197fd19b8c1b75bd04f048a",
+      "size": 641
+    },
+    {
+      "path": "experiments/baseline/imdb/42_densebert_results.json",
+      "mode": "100644",
+      "sha": "3b76ea6cbdcf9e3ac35688b111be6a3a4c73d8df",
+      "size": 696
+    },
+    {
+      "path": "experiments/baseline/imdb/456_densebert.log",
+      "mode": "100644",
+      "sha": "299df6139f24e98b9500d3d292bc03872b085826",
+      "size": 641
+    },
+    {
+      "path": "experiments/baseline/imdb/456_densebert_results.json",
+      "mode": "100644",
+      "sha": "ffb8a7d6bc03a4de44b6912f98c83f4955bfa7b4",
+      "size": 701
+    },
+    {
+      "path": "experiments/compute_results.py",
+      "mode": "100644",
+      "sha": "217bcb835d0827303e622bb52b97f0297151bdc9",
+      "size": 9797
+    },
+    {
+      "path": "experiments/deebert/agnews/run_01/results.json",
+      "mode": "100644",
+      "sha": "4494399786cf95e036fbba7144dfc9eb38b3a65c",
+      "size": 1790
+    },
+    {
+      "path": "experiments/deebert/agnews/run_01/training.log",
+      "mode": "100644",
+      "sha": "9865b93bab069de159a45fa9aade6ade5768c0cc",
+      "size": 2062
+    },
+    {
+      "path": "experiments/deebert/agnews/run_02/results.json",
+      "mode": "100644",
+      "sha": "b4f04f11d597c97977c875a73ea469a36ae298cd",
+      "size": 1577
+    },
+    {
+      "path": "experiments/deebert/agnews/run_02/training.log",
+      "mode": "100644",
+      "sha": "033c0f9624f0736714eedb28d5f1817eee9fbe01",
+      "size": 2038
+    },
+    {
+      "path": "experiments/deebert/agnews/run_03/results.json",
+      "mode": "100644",
+      "sha": "8e479eb78cef058c90aba936fd05afe01ea6259b",
+      "size": 1573
+    },
+    {
+      "path": "experiments/deebert/agnews/run_03/training.log",
+      "mode": "100644",
+      "sha": "ca02d620c533f53ab9ad856ce22bde0bed55a30b",
+      "size": 2038
+    },
+    {
+      "path": "experiments/deebert/imdb/run_01/results.json",
+      "mode": "100644",
+      "sha": "ed2c8291ea8b992c8f6f78d7e541a1f29477a055",
+      "size": 1558
+    },
+    {
+      "path": "experiments/deebert/imdb/run_01/training.log",
+      "mode": "100644",
+      "sha": "74d3cea06be4788728d3a15d2208da8b7315a6ef",
+      "size": 2051
+    },
+    {
+      "path": "experiments/deebert/imdb/run_02/results.json",
+      "mode": "100644",
+      "sha": "e8ba7017835c1dbed101f7d0016b8474ce9a5f27",
+      "size": 1373
+    },
+    {
+      "path": "experiments/deebert/imdb/run_02/training.log",
+      "mode": "100644",
+      "sha": "49b1854313aa9acf27c490770411bef180562121",
+      "size": 2025
+    },
+    {
+      "path": "experiments/deebert/imdb/run_03/results.json",
+      "mode": "100644",
+      "sha": "ffb0ff976e004a1c8d05b68df52cb006b3c772cf",
+      "size": 1378
+    },
+    {
+      "path": "experiments/deebert/imdb/run_03/training.log",
+      "mode": "100644",
+      "sha": "e132cc992b980467cf91e3ab56e7eec0eb8bf588",
+      "size": 2025
+    },
+    {
+      "path": "experiments/flops.py",
+      "mode": "100644",
+      "sha": "c283c6f68b2ee72dbb442f34ba5a77b56913eeaa",
+      "size": 8198
+    },
+    {
+      "path": "experiments/hdc/agnews/run_01/results.json",
+      "mode": "100644",
+      "sha": "1e1d4023d2640ea8bdd840cd73266d9cbefddb92",
+      "size": 7335
+    },
+    {
+      "path": "experiments/hdc/agnews/run_01/training.log",
+      "mode": "100644",
+      "sha": "14c5b05227a525fa99d91e7ac602643940dd0d1a",
+      "size": 4013
+    },
+    {
+      "path": "experiments/hdc/agnews/run_02/results.json",
+      "mode": "100644",
+      "sha": "d634fa994b12b8568dc471a28e858711627753fd",
+      "size": 7191
+    },
+    {
+      "path": "experiments/hdc/agnews/run_02/training.log",
+      "mode": "100644",
+      "sha": "46606831a9341b04583471fb322476580cd88a30",
+      "size": 3990
+    },
+    {
+      "path": "experiments/hdc/agnews/run_03/results.json",
+      "mode": "100644",
+      "sha": "736418ff8b316a588e245952dac201ede11a9b08",
+      "size": 7145
+    },
+    {
+      "path": "experiments/hdc/agnews/run_03/training.log",
+      "mode": "100644",
+      "sha": "611bd1e9d2a4e518084fd4e93990a2fee3114d4e",
+      "size": 3990
+    },
+    {
+      "path": "experiments/hdc/imdb/run_01/results.json",
+      "mode": "100644",
+      "sha": "bb5f2b1ec4eda098b4e3310404c6657460a7dbb8",
+      "size": 6267
+    },
+    {
+      "path": "experiments/hdc/imdb/run_01/training.log",
+      "mode": "100644",
+      "sha": "8d9c47299cafcf43be52f26cf1440e2a8a56edad",
+      "size": 3859
+    },
+    {
+      "path": "experiments/hdc/imdb/run_02/results.json",
+      "mode": "100644",
+      "sha": "e4e0bfa5ec726c22aaf5a01f4cae3452a45f548e",
+      "size": 6153
+    },
+    {
+      "path": "experiments/hdc/imdb/run_02/training.log",
+      "mode": "100644",
+      "sha": "2a5161d06de9dda0024ac67e426f9bd8cfba073a",
+      "size": 3843
+    },
+    {
+      "path": "experiments/hdc/imdb/run_03/results.json",
+      "mode": "100644",
+      "sha": "266125bd75861e52563157b3eab3edff581a3f87",
+      "size": 6156
+    },
+    {
+      "path": "experiments/hdc/imdb/run_03/training.log",
+      "mode": "100644",
+      "sha": "7c4569fdc621ee848332ccad632172654a9f16df",
+      "size": 3844
+    },
+    {
+      "path": "experiments/results_summary.json",
+      "mode": "100644",
+      "sha": "b8c434ccafa8315e80097ab15a580177494e0ea6",
+      "size": 6395
+    },
+    {
+      "path": "experiments/router_tuning/agnews/run_01/results.json",
+      "mode": "100644",
+      "sha": "0421681f853487d479b5f2b27424e7bf5904ce8f",
+      "size": 7463
+    },
+    {
+      "path": "experiments/router_tuning/agnews/run_01/training.log",
+      "mode": "100644",
+      "sha": "b06e8b5bd052e9e401602f0a4c22a38f5c01f370",
+      "size": 3299
+    },
+    {
+      "path": "experiments/router_tuning/agnews/run_02/results.json",
+      "mode": "100644",
+      "sha": "3de332c6c9fa16bc9dd85cd37df9c07a97056d74",
+      "size": 7255
+    },
+    {
+      "path": "experiments/router_tuning/agnews/run_02/training.log",
+      "mode": "100644",
+      "sha": "e8243404fb7fdec19a68a235efaf5d87d743fc3f",
+      "size": 3302
+    },
+    {
+      "path": "experiments/router_tuning/agnews/run_03/results.json",
+      "mode": "100644",
+      "sha": "e1f11f5a047c16c33e87a4e4d067ad321e5f932e",
+      "size": 7295
+    },
+    {
+      "path": "experiments/router_tuning/agnews/run_03/training.log",
+      "mode": "100644",
+      "sha": "2ba97abc3e745c479952c8ea39f26774f9564ca1",
+      "size": 3302
+    },
+    {
+      "path": "experiments/router_tuning/imdb/run_01/results.json",
+      "mode": "100644",
+      "sha": "3e507ee8ff75c75e270e86daf9f30957f6ccd03c",
+      "size": 7329
+    },
+    {
+      "path": "experiments/router_tuning/imdb/run_01/training.log",
+      "mode": "100644",
+      "sha": "2ccfde71108db679efc8183884bbdfa085338837",
+      "size": 3285
+    },
+    {
+      "path": "experiments/router_tuning/imdb/run_02/results.json",
+      "mode": "100644",
+      "sha": "da0cfd67246e166cb6dec9f968d07d34e2fe7687",
+      "size": 7187
+    },
+    {
+      "path": "experiments/router_tuning/imdb/run_02/training.log",
+      "mode": "100644",
+      "sha": "da10e9284cb52d198e240fae9b9231c8e4b81f8e",
+      "size": 3286
+    },
+    {
+      "path": "experiments/router_tuning/imdb/run_03/results.json",
+      "mode": "100644",
+      "sha": "a8f99eb73dfc3a2dc112bf6b7739941df44d2d4e",
+      "size": 7177
+    },
+    {
+      "path": "experiments/router_tuning/imdb/run_03/training.log",
+      "mode": "100644",
+      "sha": "c25094c272d50de677f03866e1dc20abe007e186",
+      "size": 3286
+    },
+    {
+      "path": "experiments_pareto/deebert/agnews/run_01/pareto.json",
+      "mode": "100644",
+      "sha": "6fe814b8b76cbe113b9d6805b0889627e019acd7",
+      "size": 1678
+    },
+    {
+      "path": "experiments_pareto/deebert/agnews/run_01/results.json",
+      "mode": "100644",
+      "sha": "f46ed0ecbf94a637da1fc861d539f018c55f14bf",
+      "size": 1811
+    },
+    {
+      "path": "experiments_pareto/deebert/agnews/run_01/training.log",
+      "mode": "100644",
+      "sha": "3e5c56db38dcaef5ad43af7e3609ef41d4e649d0",
+      "size": 2083
+    },
+    {
+      "path": "experiments_pareto/deebert/imdb/run_01/pareto.json",
+      "mode": "100644",
+      "sha": "c3b1715adce1ec98bc9f1520b52bb8e9384eebd2",
+      "size": 1664
+    },
+    {
+      "path": "experiments_pareto/deebert/imdb/run_01/results.json",
+      "mode": "100644",
+      "sha": "5693703ceef7c6283a1251c926351bc2bc1f7e71",
+      "size": 1579
+    },
+    {
+      "path": "experiments_pareto/deebert/imdb/run_01/training.log",
+      "mode": "100644",
+      "sha": "1f3f9774692c42639f9b2d9337bfd0180220cd57",
+      "size": 2072
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.3/results.json",
+      "mode": "100644",
+      "sha": "a34e13c6bb9354f2fa6c075e45218a8f265538fd",
+      "size": 6629
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.3/training.log",
+      "mode": "100644",
+      "sha": "4d60c4db1070bb71f0c3c126f31e8533ee864043",
+      "size": 4005
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.4/results.json",
+      "mode": "100644",
+      "sha": "e7e8df837607b728345983b840295a27d80306a4",
+      "size": 6586
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.4/training.log",
+      "mode": "100644",
+      "sha": "d49ccdc70ec6b9319a91e343f59c74a15f05c26f",
+      "size": 4005
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.5/results.json",
+      "mode": "100644",
+      "sha": "608611493a3da1e54ba275227b81b2adfe2b3162",
+      "size": 6579
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.5/training.log",
+      "mode": "100644",
+      "sha": "a1949a5106decf276a386935441416cb8398cc04",
+      "size": 4005
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.6/results.json",
+      "mode": "100644",
+      "sha": "d4c9293e675f1324efb4d22110fa981582bd343b",
+      "size": 6589
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.6/training.log",
+      "mode": "100644",
+      "sha": "0773f95574d392e878a80c372870ddfc0bad9b84",
+      "size": 4005
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.7/results.json",
+      "mode": "100644",
+      "sha": "ecd308e840b78e3c5b1ae708781ed6d29e430b20",
+      "size": 6583
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.7/training.log",
+      "mode": "100644",
+      "sha": "347549ab4278ea4787376baf11ef48eee8848b98",
+      "size": 4005
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.8/results.json",
+      "mode": "100644",
+      "sha": "44068d891a583f2291ee6d822c807d36b830bbe3",
+      "size": 6564
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.8/training.log",
+      "mode": "100644",
+      "sha": "7afbd0d83f295e819be1efc4f7cee8314dc2ce1d",
+      "size": 4005
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.9/results.json",
+      "mode": "100644",
+      "sha": "bc735af2e0ba2e8d37af361e91d38de0171e1edd",
+      "size": 6556
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/keep_0.9/training.log",
+      "mode": "100644",
+      "sha": "c813ad6ee47e4272a901d191a563c8319d3410f9",
+      "size": 4005
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/pareto.json",
+      "mode": "100644",
+      "sha": "b6904253c90d3cea123f9bc9f8248eabf5dab0ca",
+      "size": 18314
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/shared_step1/results.json",
+      "mode": "100644",
+      "sha": "01ae7df5da6ab9db69b803958e7808147c1d999d",
+      "size": 3181
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/shared_step1/training.log",
+      "mode": "100644",
+      "sha": "f24fb9dfa460104ccf7fc1eae4b9ec25f357f550",
+      "size": 3766
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/shared_step2/results.json",
+      "mode": "100644",
+      "sha": "949898a78253bfbb52bf41e3a7a090de8dee1605",
+      "size": 3905
+    },
+    {
+      "path": "experiments_pareto/hdcbert/agnews/shared_step2/training.log",
+      "mode": "100644",
+      "sha": "0d8e1ea74cb646ac8a31c2a6d7479d1b857883fc",
+      "size": 3923
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.3/results.json",
+      "mode": "100644",
+      "sha": "3f51cacbe5355c3fa9d88fbb7833b689caa5695d",
+      "size": 5689
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.3/training.log",
+      "mode": "100644",
+      "sha": "2c56c3cba71287a62ae4c4078b5359dabe563fce",
+      "size": 3837
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.4/results.json",
+      "mode": "100644",
+      "sha": "62b8a93278b5f6081f1944d3b943aa2b6c0885bc",
+      "size": 5669
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.4/training.log",
+      "mode": "100644",
+      "sha": "34acc6b265fd16a4ecbda01f047925598a00dd2d",
+      "size": 3837
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.5/results.json",
+      "mode": "100644",
+      "sha": "2de84fce90e922d3fe5d9d0b53e211e0e133066e",
+      "size": 5667
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.5/training.log",
+      "mode": "100644",
+      "sha": "992c0f5d6f627b6fe96b72dfbeb06bd82b85661a",
+      "size": 3837
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.6/results.json",
+      "mode": "100644",
+      "sha": "88ebdb2e3de81eb844474fc18a653a97def28932",
+      "size": 5664
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.6/training.log",
+      "mode": "100644",
+      "sha": "854399f54de1eb399938f8f2179bd8aafd3951e4",
+      "size": 3837
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.7/results.json",
+      "mode": "100644",
+      "sha": "10bc0b8d1c3cdc87214ad72eb86db13f806f8f88",
+      "size": 5646
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.7/training.log",
+      "mode": "100644",
+      "sha": "5446ca29b80d460556d3a771a2b1338b90c8c2dc",
+      "size": 3837
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.8/results.json",
+      "mode": "100644",
+      "sha": "1efa3b932bc081cde4b13720658aadb278458c34",
+      "size": 5655
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.8/training.log",
+      "mode": "100644",
+      "sha": "67d48a4b0d02d238645d47ba9665a3630a3bcfa1",
+      "size": 3837
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.9/results.json",
+      "mode": "100644",
+      "sha": "baba3c3415461eb2462d980689aa3c7d039ced09",
+      "size": 5633
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/keep_0.9/training.log",
+      "mode": "100644",
+      "sha": "f58782145b71161406917e4dbc91b921e133416d",
+      "size": 3837
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/pareto.json",
+      "mode": "100644",
+      "sha": "ee7bc1b253c93220e83750a5a992308cc2fe0581",
+      "size": 18042
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/shared_step1/results.json",
+      "mode": "100644",
+      "sha": "8a29765235e51c913626181f53a0dc51f9be952a",
+      "size": 3073
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/shared_step1/training.log",
+      "mode": "100644",
+      "sha": "9bb2f252c30357545e7b2656264469fe8d07b602",
+      "size": 3617
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/shared_step2/results.json",
+      "mode": "100644",
+      "sha": "917106f72000f84effc34ac4c718809c16adca85",
+      "size": 3614
+    },
+    {
+      "path": "experiments_pareto/hdcbert/imdb/shared_step2/training.log",
+      "mode": "100644",
+      "sha": "f085ff0edc074ee0f55fc7b3192ef44a4f84030b",
+      "size": 3759
+    },
+    {
+      "path": "experiments_pareto/pareto_curves.png",
+      "mode": "100644",
+      "sha": "558610c235310c4d9ab853e591f5434a76fe08ed",
+      "size": 213054
+    },
+    {
+      "path": "experiments_pareto/pareto_summary.json",
+      "mode": "100644",
+      "sha": "cce111aabbe236fc211a5f41db53e808d16cf0f7",
+      "size": 30761
+    },
+    {
+      "path": "experiments_pareto/plot_pareto.py",
+      "mode": "100644",
+      "sha": "06c8b0c8071fb9091bf61b2f0e3f2b05cf952c3e",
+      "size": 13972
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.3/results.json",
+      "mode": "100644",
+      "sha": "7b56fb67edc2b3c497823811b87adaff60be7ec4",
+      "size": 7379
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.3/training.log",
+      "mode": "100644",
+      "sha": "ec3c76ca02073703e89282fad35b957534e0ac9b",
+      "size": 3305
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.4/results.json",
+      "mode": "100644",
+      "sha": "9a422ad75be1f3e620a66eb3879ac2831357e1f3",
+      "size": 7352
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.4/training.log",
+      "mode": "100644",
+      "sha": "bea48a50efd1c84561954eb0fe41b055a777e3e3",
+      "size": 3305
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.5/results.json",
+      "mode": "100644",
+      "sha": "81ac876a3007d329dbd14d64d0b95d526a9366ca",
+      "size": 7331
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.5/training.log",
+      "mode": "100644",
+      "sha": "febfbbba02a101440e874ae08c2236830c57c4b1",
+      "size": 3305
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.6/results.json",
+      "mode": "100644",
+      "sha": "1bce0d7e63af344b3770b9125ea1650d7e492711",
+      "size": 7330
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.6/training.log",
+      "mode": "100644",
+      "sha": "b939d3d86f56156463a84879e0e930707f92c6c4",
+      "size": 3305
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.7/results.json",
+      "mode": "100644",
+      "sha": "a682eae8bc34ed4369fa4d2e93011a1e6c0c186d",
+      "size": 7282
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.7/training.log",
+      "mode": "100644",
+      "sha": "b5a2fcc270dd76a112ae4899a82ff181221c1abf",
+      "size": 3305
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.8/results.json",
+      "mode": "100644",
+      "sha": "dc57affa370597ef3edb9dced148b4b4addd3286",
+      "size": 7272
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.8/training.log",
+      "mode": "100644",
+      "sha": "18de0e7df3659eab3cc88d92f176357702130b2f",
+      "size": 3305
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.9/results.json",
+      "mode": "100644",
+      "sha": "f1e3135e96e60447d10d572ea5930feaacb21ba8",
+      "size": 7277
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/keep_0.9/training.log",
+      "mode": "100644",
+      "sha": "a7c55c62c5022173b40f6b4b7e1f7f44bc83440d",
+      "size": 3305
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/pareto.json",
+      "mode": "100644",
+      "sha": "8ddf019dfc09cb0fceb6af7a46116465a535990f",
+      "size": 2644
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/shared_step1/results.json",
+      "mode": "100644",
+      "sha": "d156dc4ed84679c63a58a7cdcf90d784c1b26d49",
+      "size": 7554
+    },
+    {
+      "path": "experiments_pareto/routerbert/agnews/shared_step1/training.log",
+      "mode": "100644",
+      "sha": "ce16ef4f149a6362b3ebe07f37852be55fa16b92",
+      "size": 3339
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.3/results.json",
+      "mode": "100644",
+      "sha": "ea014678bf226625910753ca4d882d10b68570c0",
+      "size": 7275
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.3/training.log",
+      "mode": "100644",
+      "sha": "8008ed688371cd55bc681b58a169cb0ec2dba6a0",
+      "size": 3289
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.4/results.json",
+      "mode": "100644",
+      "sha": "af8b3a68710c73ecc78716e84dc6ebb3127b8fb1",
+      "size": 7267
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.4/training.log",
+      "mode": "100644",
+      "sha": "e6de44264e85211067933b5185b49be619a22a95",
+      "size": 3289
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.5/results.json",
+      "mode": "100644",
+      "sha": "d8550b7a758f3ace1b7de1a482a505c87d2213c8",
+      "size": 7265
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.5/training.log",
+      "mode": "100644",
+      "sha": "2b21513e36c7b169027fe985e1069df44c92b5d0",
+      "size": 3289
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.6/results.json",
+      "mode": "100644",
+      "sha": "7f4a24f8df1a473eefe3022917089dfa1d108716",
+      "size": 7209
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.6/training.log",
+      "mode": "100644",
+      "sha": "bedcad3a798350174fbba1ba63b191d0d94a247f",
+      "size": 3289
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.7/results.json",
+      "mode": "100644",
+      "sha": "c345ab07a2f1f4a8963d035ec80083a51428f7d4",
+      "size": 7180
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.7/training.log",
+      "mode": "100644",
+      "sha": "1a0c130ddf6ffb12aac9f309de1f624130def0f2",
+      "size": 3289
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.8/results.json",
+      "mode": "100644",
+      "sha": "18c67c72e45e58318b3ae49d1e919177c06ed59c",
+      "size": 7181
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.8/training.log",
+      "mode": "100644",
+      "sha": "7b13394183a6cbb74fc9a0ad0de82910566aa37c",
+      "size": 3289
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.9/results.json",
+      "mode": "100644",
+      "sha": "a0a94f88f6da808bc577d0f995a061d951919222",
+      "size": 7195
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/keep_0.9/training.log",
+      "mode": "100644",
+      "sha": "b8ec10dbbb490124ccb6477beef853cc76003ee5",
+      "size": 3289
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/pareto.json",
+      "mode": "100644",
+      "sha": "2c9a6dda3f93bba9b83b0bd9bbcdb0b500e2d1b8",
+      "size": 2636
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/shared_step1/results.json",
+      "mode": "100644",
+      "sha": "d1d0227e3734e782188b8d635d6e3aca4bd2a9b1",
+      "size": 7435
+    },
+    {
+      "path": "experiments_pareto/routerbert/imdb/shared_step1/training.log",
+      "mode": "100644",
+      "sha": "cc25e117c4c1775c1189920fdb9b6dc79a1f278b",
+      "size": 3325
+    },
+    {
+      "path": "experiments_split/agnews/shared_step1/results.json",
+      "mode": "100644",
+      "sha": "8352cf747bcaaa8a792be5c3a0a5a74064e0e7b3",
+      "size": 3136
+    },
+    {
+      "path": "experiments_split/agnews/shared_step1/training.log",
+      "mode": "100644",
+      "sha": "a49679452c043486c3f347daf0489df4ea623c92",
+      "size": 3739
+    },
+    {
+      "path": "experiments_split/agnews/split_10/results.json",
+      "mode": "100644",
+      "sha": "4ddb04c1ee78bff06ea4741685c5b4e4bf7e361a",
+      "size": 5774
+    },
+    {
+      "path": "experiments_split/agnews/split_10/training.log",
+      "mode": "100644",
+      "sha": "0e9017ec681204030e2e992cadecaf10988cbd39",
+      "size": 3754
+    },
+    {
+      "path": "experiments_split/agnews/split_2/results.json",
+      "mode": "100644",
+      "sha": "bcf3b6d96c3c032407075f193e57c5d19641b161",
+      "size": 8526
+    },
+    {
+      "path": "experiments_split/agnews/split_2/training.log",
+      "mode": "100644",
+      "sha": "5b7b316f457a2173a8bb5362e841f96d34c5feac",
+      "size": 4219
+    },
+    {
+      "path": "experiments_split/agnews/split_4/results.json",
+      "mode": "100644",
+      "sha": "40158faf4b2cca0b752bbb160d35f530f1c88354",
+      "size": 7871
+    },
+    {
+      "path": "experiments_split/agnews/split_4/training.log",
+      "mode": "100644",
+      "sha": "936d8af62fc9152e3f50e195595ae5c321443ca0",
+      "size": 4101
+    },
+    {
+      "path": "experiments_split/agnews/split_6/results.json",
+      "mode": "100644",
+      "sha": "e7cfd75918702acd29eb5556dcac74c4f47d7992",
+      "size": 7164
+    },
+    {
+      "path": "experiments_split/agnews/split_6/training.log",
+      "mode": "100644",
+      "sha": "14c3d28375e904a6d3f6e2fd719aba82a7be96e4",
+      "size": 3983
+    },
+    {
+      "path": "experiments_split/agnews/split_8/results.json",
+      "mode": "100644",
+      "sha": "1b46efc163554636e0db8fbd3349bda339678110",
+      "size": 6449
+    },
+    {
+      "path": "experiments_split/agnews/split_8/training.log",
+      "mode": "100644",
+      "sha": "1b355cafe0ff437edd5412ed22053fa5f15c0efb",
+      "size": 3864
+    },
+    {
+      "path": "experiments_split/computation_flow.png",
+      "mode": "100644",
+      "sha": "ceb3843e0ae2c29743ab2c3f4e03e09ede871d71",
+      "size": 218497
+    },
+    {
+      "path": "experiments_split/imdb/shared_step1/results.json",
+      "mode": "100644",
+      "sha": "da7f7a3b68f43bf63ec086ce03c490c601bb850a",
+      "size": 3065
+    },
+    {
+      "path": "experiments_split/imdb/shared_step1/training.log",
+      "mode": "100644",
+      "sha": "3ce8fd3a911c039151989336c9fff4e5a3275651",
+      "size": 3727
+    },
+    {
+      "path": "experiments_split/imdb/split_10/results.json",
+      "mode": "100644",
+      "sha": "a7c31cc0dbf0ccbcb443d432a1ef08ed8011b4bd",
+      "size": 5460
+    },
+    {
+      "path": "experiments_split/imdb/split_10/training.log",
+      "mode": "100644",
+      "sha": "859f5da0cf7c1b59cba77dafd03151db1ec1033a",
+      "size": 3728
+    },
+    {
+      "path": "experiments_split/imdb/split_2/results.json",
+      "mode": "100644",
+      "sha": "7ac164fe4d45b0a7a32029ad8bdbd5d6e1685284",
+      "size": 8147
+    },
+    {
+      "path": "experiments_split/imdb/split_2/training.log",
+      "mode": "100644",
+      "sha": "c5e8f0f5db5d0142427d3bf363bc8b59c804fd45",
+      "size": 4189
+    },
+    {
+      "path": "experiments_split/imdb/split_4/results.json",
+      "mode": "100644",
+      "sha": "786e07fbde4a37eeba2a0bfc49aad83e03f47a4c",
+      "size": 7493
+    },
+    {
+      "path": "experiments_split/imdb/split_4/training.log",
+      "mode": "100644",
+      "sha": "79b2ebb75a61a17d44b0e727e097c354d946bdcf",
+      "size": 4072
+    },
+    {
+      "path": "experiments_split/imdb/split_6/results.json",
+      "mode": "100644",
+      "sha": "c32a1f05e4fc8c5ec73440705f0ca1141379397b",
+      "size": 6800
+    },
+    {
+      "path": "experiments_split/imdb/split_6/training.log",
+      "mode": "100644",
+      "sha": "5555094f9b0003aa45193817f15e8ef37d278b56",
+      "size": 3953
+    },
+    {
+      "path": "experiments_split/imdb/split_8/results.json",
+      "mode": "100644",
+      "sha": "d9270532029ca80dda44c6caaef9c2349bb74fbd",
+      "size": 6132
+    },
+    {
+      "path": "experiments_split/imdb/split_8/training.log",
+      "mode": "100644",
+      "sha": "5d87b033912e48f5314d0584d8984c94f0304824",
+      "size": 3838
+    },
+    {
+      "path": "experiments_split/mod_style_comparison.png",
+      "mode": "100644",
+      "sha": "d5d9767d0d4b120786e4e60a96431a86387b8c0a",
+      "size": 155260
+    },
+    {
+      "path": "experiments_split/plot_computation_flow.py",
+      "mode": "100644",
+      "sha": "5e8cee9f7aa50823aaa847d2b77217c289537c77",
+      "size": 9434
+    },
+    {
+      "path": "experiments_split/plot_mod_style.py",
+      "mode": "100644",
+      "sha": "9cd94e182728299f39f0403dbfa95dfa5dd769e5",
+      "size": 8083
+    },
+    {
+      "path": "experiments_split/plot_split.py",
+      "mode": "100644",
+      "sha": "4201a4c7abe2e93d7e2ae5756550833e06e8a652",
+      "size": 11682
+    },
+    {
+      "path": "experiments_split/split_ablation.png",
+      "mode": "100644",
+      "sha": "6160cf3b3b923ea7396d1665fd2dec477c5d2378",
+      "size": 288504
+    },
+    {
+      "path": "experiments_split/split_flops_accuracy.png",
+      "mode": "100644",
+      "sha": "bd72e003e0e675a06f241dfdfb451c08a5194ced",
+      "size": 86677
+    },
+    {
+      "path": "main_deebert.py",
+      "mode": "100644",
+      "sha": "af6a7ca4cb1027a575b420de58514fcd928234ae",
+      "size": 7787
+    },
+    {
+      "path": "main_densebert.py",
+      "mode": "100644",
+      "sha": "5047d9e76541a75ea56fe9e782bd02b58bdcf867",
+      "size": 5197
+    },
+    {
+      "path": "main_hdcbert.py",
+      "mode": "100644",
+      "sha": "71a6588fbf3c15d282f8cb5e91e61c3dbabd5a7c",
+      "size": 16542
+    },
+    {
+      "path": "main_routerbert.py",
+      "mode": "100644",
+      "sha": "9f9fea2a54acb581d4588a018e2dd7f4d2987082",
+      "size": 13296
+    },
+    {
+      "path": "models/__init__.py",
+      "mode": "100644",
+      "sha": "834b8f77713b3a049bb62ac13c6e05fa077c5dfb",
+      "size": 180
+    },
+    {
+      "path": "models/bert_baseline.py",
+      "mode": "100644",
+      "sha": "44418650a8582cd95ec7a6f7d37bf7d9d3008adb",
+      "size": 1543
+    },
+    {
+      "path": "models/deebert.py",
+      "mode": "100644",
+      "sha": "b1e41aee1c3a83e642f3efcf508b52784a3914b4",
+      "size": 4417
+    },
+    {
+      "path": "models/fixed_budget_moe.py",
+      "mode": "100644",
+      "sha": "8913ab4577a40e78076e316fe97f403fb9904ec2",
+      "size": 3370
+    },
+    {
+      "path": "models/hdc_bert.py",
+      "mode": "100644",
+      "sha": "507d37c49fa19e33fe02bbee9f6085a15677adb0",
+      "size": 13828
+    },
+    {
+      "path": "models/moe_bert.py",
+      "mode": "100644",
+      "sha": "cbe8c84c2b7777188f1afdca40168b116c47a834",
+      "size": 6179
+    },
+    {
+      "path": "models/router_tuning_bert.py",
+      "mode": "100644",
+      "sha": "1bf6fbb1d09903777fcc9c82cc20f44956b5686f",
+      "size": 14008
+    },
+    {
+      "path": "moe_network_setup.py",
+      "mode": "100644",
+      "sha": "2e6488cc2de5c3a772aced7533766f6ce53d4711",
+      "size": 401
+    },
+    {
+      "path": "requirements-stage2.txt",
+      "mode": "100644",
+      "sha": "f6586c288ec01543f06795b72975275ea6c3f2f0",
+      "size": 580
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "sha": "fbd4d1756593613291d8582b30b1dd6e3a8aefb3",
+      "size": 857
+    },
+    {
+      "path": "results_discussion_materials.md",
+      "mode": "100644",
+      "sha": "7cc01c45b5a24691848ad0c7350a6f142c469fcf",
+      "size": 14754
+    },
+    {
+      "path": "run_baseline.sh",
+      "mode": "100755",
+      "sha": "b3b069551ae36c63621d68c7db0d4d1680375e53",
+      "size": 741
+    },
+    {
+      "path": "run_best_split.sh",
+      "mode": "100755",
+      "sha": "fa88c608cf1b03e56c6d52b8f57140a94a596df7",
+      "size": 3574
+    },
+    {
+      "path": "run_deebert.sh",
+      "mode": "100644",
+      "sha": "d71da1424971bb6681a6298aab9b2f25d6680b6a",
+      "size": 775
+    },
+    {
+      "path": "run_hdcbert.sh",
+      "mode": "100755",
+      "sha": "bfcfe188b89bb5b8493dbaba466989f109b6561e",
+      "size": 2522
+    },
+    {
+      "path": "run_pareto_deebert.sh",
+      "mode": "100644",
+      "sha": "c973cb9f12c9bd9853c13808658ee96653c2c91b",
+      "size": 1355
+    },
+    {
+      "path": "run_pareto_hdcbert.sh",
+      "mode": "100755",
+      "sha": "25013eb2d101ac0580532efaea2dafdc0502e9d6",
+      "size": 6215
+    },
+    {
+      "path": "run_pareto_routerbert.sh",
+      "mode": "100755",
+      "sha": "22fac4ea693591420295337c5d1221845bc6b669",
+      "size": 3811
+    },
+    {
+      "path": "run_routerbert.sh",
+      "mode": "100755",
+      "sha": "f690fb213ff6548986acfa4a29aa5d1e4d4179e3",
+      "size": 2393
+    },
+    {
+      "path": "scripts/serve_stage2.ps1",
+      "mode": "100644",
+      "sha": "1a4355d1da304ecab197a3e9d1b6044146625f0e",
+      "size": 2938
+    },
+    {
+      "path": "scripts/setup_stage2.ps1",
+      "mode": "100644",
+      "sha": "88516175aced953e824312344089995420023c14",
+      "size": 12056
+    },
+    {
+      "path": "scripts/toolchain_probe.py",
+      "mode": "100644",
+      "sha": "09eecd105c6222451a63c61b8f4eea3a4e6a8745",
+      "size": 6134
+    },
+    {
+      "path": "serving_stage2/README.md",
+      "mode": "100644",
+      "sha": "9280d7be1ad32f24e08a9000fdb110eae785d775",
+      "size": 8521
+    },
+    {
+      "path": "serving_stage2/__init__.py",
+      "mode": "100644",
+      "sha": "0671822c38752ae1fff6f68569850b02ea803ec9",
+      "size": 77
+    },
+    {
+      "path": "serving_stage2/app.py",
+      "mode": "100644",
+      "sha": "1a057c4e11cf9df62e6366f4e725ff7a51b09403",
+      "size": 9893
+    },
+    {
+      "path": "serving_stage2/entry.py",
+      "mode": "100644",
+      "sha": "7c44006a4d52abda43ef38888dfc9812be56938c",
+      "size": 1623
+    },
+    {
+      "path": "serving_stage2/experiment.py",
+      "mode": "100644",
+      "sha": "44960448775bf2e02c68280db0ad95515bbd5804",
+      "size": 9247
+    },
+    {
+      "path": "serving_stage2/ipc.py",
+      "mode": "100644",
+      "sha": "694b9dcd1e6a2d65a4da34718e2e01a4852a9198",
+      "size": 3540
+    },
+    {
+      "path": "serving_stage2/loadtest.py",
+      "mode": "100644",
+      "sha": "f4c84c1cd00aedb02e0169e422af338a1e627f7c",
+      "size": 8770
+    },
+    {
+      "path": "serving_stage2/make_corpus.py",
+      "mode": "100644",
+      "sha": "ceffd145cd07e934d99208a625859fdbdeb4135b",
+      "size": 7594
+    },
+    {
+      "path": "serving_stage2/scheduler.py",
+      "mode": "100644",
+      "sha": "b1138fcd06632da38cdf6b017e9fe241976d48e9",
+      "size": 11403
+    },
+    {
+      "path": "serving_stage2/security.py",
+      "mode": "100644",
+      "sha": "e40bfd3df68a2abc06b1d4b7d89834c65845a155",
+      "size": 1340
+    },
+    {
+      "path": "serving_stage2/tokenization.py",
+      "mode": "100644",
+      "sha": "ab44a921bc1df43a64592bd5e4e9d42e22a6b932",
+      "size": 998
+    },
+    {
+      "path": "src/data/processed/placeholder.py",
+      "mode": "100644",
+      "sha": "134e0d6f3da86c42b5699ce5e7890f8f939b471b",
+      "size": 59
+    },
+    {
+      "path": "src/data/raw/placeholder.py",
+      "mode": "100644",
+      "sha": "134e0d6f3da86c42b5699ce5e7890f8f939b471b",
+      "size": 59
+    },
+    {
+      "path": "src/logs/placeholder.py",
+      "mode": "100644",
+      "sha": "134e0d6f3da86c42b5699ce5e7890f8f939b471b",
+      "size": 59
+    },
+    {
+      "path": "src/plots/placeholder.py",
+      "mode": "100644",
+      "sha": "134e0d6f3da86c42b5699ce5e7890f8f939b471b",
+      "size": 59
+    },
+    {
+      "path": "tests/test_batched_query.py",
+      "mode": "100644",
+      "sha": "62436fa8827de6e4c362618b4233e77adb9907e9",
+      "size": 7266
+    },
+    {
+      "path": "tests/test_comparator_runtime.py",
+      "mode": "100644",
+      "sha": "bd4fbd0ab27dc7af348523582b0c78a05e48aa5a",
+      "size": 8226
+    },
+    {
+      "path": "tests/test_comparator_training.py",
+      "mode": "100644",
+      "sha": "fd714bbdb3aed9d9137af856c92beed9a504fc52",
+      "size": 4470
+    },
+    {
+      "path": "tests/test_comparison_protocol.py",
+      "mode": "100644",
+      "sha": "8112069814110bb4a9d1a5421db452602145f22c",
+      "size": 17790
+    },
+    {
+      "path": "tests/test_hdc_runtime.py",
+      "mode": "100644",
+      "sha": "e39fbcef35d52bf1297b019bfa38f43f53dc465d",
+      "size": 10585
+    },
+    {
+      "path": "tests/test_latency_protocol.py",
+      "mode": "100644",
+      "sha": "764f91e7ab3f9185139aa39f03de64cbe44964d6",
+      "size": 5840
+    },
+    {
+      "path": "tests/test_moe_conversion.py",
+      "mode": "100644",
+      "sha": "3076d3bdfc1b3fc6056d91bdec31498d33595a5a",
+      "size": 3843
+    },
+    {
+      "path": "tests/test_moe_dispatch.py",
+      "mode": "100644",
+      "sha": "eaca98a412338d13b641fd7295615a31800db674",
+      "size": 2598
+    },
+    {
+      "path": "tests/test_moe_firewall_powershell.py",
+      "mode": "100644",
+      "sha": "4ddaa6e3711b0326f4f744e03bf8c7d793368e8b",
+      "size": 5136
+    },
+    {
+      "path": "tests/test_moe_flops.py",
+      "mode": "100644",
+      "sha": "75dbb54c87d204ffd582950d9af63232a64e8340",
+      "size": 930
+    },
+    {
+      "path": "tests/test_moe_graph_entry.py",
+      "mode": "100644",
+      "sha": "5e7aebd4f2a93d501c387dc3c877e26adeeeb3c6",
+      "size": 1545
+    },
+    {
+      "path": "tests/test_moe_inference_dispatch.py",
+      "mode": "100644",
+      "sha": "639a532bda67c20ed85808d3447b11c408e0e741",
+      "size": 1532
+    },
+    {
+      "path": "tests/test_moe_isolation.py",
+      "mode": "100644",
+      "sha": "a4d46c109ef81f53ab6e5f097c49f7d28e8495b5",
+      "size": 4071
+    },
+    {
+      "path": "tests/test_moe_measurement.py",
+      "mode": "100644",
+      "sha": "13b99b90eae8f631371ff81d644316a2fb453e86",
+      "size": 3025
+    },
+    {
+      "path": "tests/test_moe_process_run.py",
+      "mode": "100644",
+      "sha": "95eb78b42bad5ba186d21f301eeb4786e2bea4df",
+      "size": 6998
+    },
+    {
+      "path": "tests/test_moe_process_setup.py",
+      "mode": "100644",
+      "sha": "5e19ab47b9b5a42fac16ac781f634cb7ce0a2d19",
+      "size": 10607
+    },
+    {
+      "path": "tests/test_moe_protocol.py",
+      "mode": "100644",
+      "sha": "e8e9d71fff4158cc246cb7e50bb2ca47d45ace48",
+      "size": 2084
+    },
+    {
+      "path": "tests/test_moe_reporting.py",
+      "mode": "100644",
+      "sha": "75c7255f2f5d883212017df85b538b1571921dde",
+      "size": 1333
+    },
+    {
+      "path": "tests/test_router_audit.py",
+      "mode": "100644",
+      "sha": "5630ce84b50c22e4ba2e9db20bbe0a301796a178",
+      "size": 5933
+    },
+    {
+      "path": "tests/test_stage2_moe_kernels.py",
+      "mode": "100644",
+      "sha": "82df10b4fa289d5304e7736b56f350a8d2180106",
+      "size": 4566
+    },
+    {
+      "path": "tests/test_stage2_serving.py",
+      "mode": "100644",
+      "sha": "e2af21ebe6da5b33a787a4e5e2e3538fce553fd5",
+      "size": 16352
+    },
+    {
+      "path": "tests/test_stage2_worker_deadline.py",
+      "mode": "100644",
+      "sha": "12e1172bb4474e44f5950bde6fbfb8dfae94bdb9",
+      "size": 762
+    },
+    {
+      "path": "third_party/licenses/vllm_APACHE_2_0.txt",
+      "mode": "100644",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357
+    },
+    {
+      "path": "train.py",
+      "mode": "100644",
+      "sha": "82dedbea0d2f53be9936c490db5f7388191884ef",
+      "size": 27018
+    },
+    {
+      "path": "utils.py",
+      "mode": "100644",
+      "sha": "41c83aff780dd89efe84b69a10ec10b9d41e346e",
+      "size": 1829
+    },
+    {
+      "path": "vllm_stage2/README.md",
+      "mode": "100644",
+      "sha": "5f4b6894c5d8ed905e0f91311cf4c15832788a21",
+      "size": 6352
+    },
+    {
+      "path": "vllm_stage2/__init__.py",
+      "mode": "100644",
+      "sha": "8fb0bb7bd36dd62888951310d6ffcc0bbfc62c3b",
+      "size": 468
+    },
+    {
+      "path": "vllm_stage2/client.py",
+      "mode": "100644",
+      "sha": "0ed63d106ca098fc1534dd48fa16874682b7f328",
+      "size": 7652
+    },
+    {
+      "path": "vllm_stage2/contract.py",
+      "mode": "100644",
+      "sha": "58c6fec1771a80fc0aea01ed430ca190962d298e",
+      "size": 3426
+    },
+    {
+      "path": "vllm_stage2/launch.py",
+      "mode": "100644",
+      "sha": "b30cde458388caf37198a8db10e93edce56d7427",
+      "size": 4582
+    },
+    {
+      "path": "vllm_stage2/model.py",
+      "mode": "100644",
+      "sha": "9a390973c340208d512f9a692ee2ae5963d187c6",
+      "size": 2803
+    },
+    {
+      "path": "vllm_stage2/pyproject.toml",
+      "mode": "100644",
+      "sha": "c097b4c3abf5ba27d4c25d5ce627f34c80975d09",
+      "size": 415
+    },
+    {
+      "path": "vllm_stage2/requirements-linux.txt",
+      "mode": "100644",
+      "sha": "436887f4cc971a2e405b6cbd434764084ca4ea20",
+      "size": 252
+    },
+    {
+      "path": "vllm_stage2/test_contract.py",
+      "mode": "100644",
+      "sha": "6b7d44b53d4cac57b4bff8267064c3b10dda3934",
+      "size": 3469
+    }
+  ]
+}

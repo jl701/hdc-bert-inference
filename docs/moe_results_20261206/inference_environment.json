@@ -1,0 +1,57 @@
+{
+  "rows": [
+    {
+      "phase": "inference_confirmation",
+      "start": "2026-12-06T23:26:41.794077+08:00",
+      "end": "2026-12-06T23:55:59.353361+08:00",
+      "samples": 876,
+      "sampled_device_memory_max_mib": 630.0,
+      "mean_device_utilization_pct": 67.45890410958904,
+      "sampled_temperature_max_c": 82.0,
+      "confirmation_samples_above_1500_mib": 0
+    },
+    {
+      "phase": "inference_diagnostics",
+      "start": "2026-12-06T23:56:09.461173+08:00",
+      "end": "2026-12-06T23:57:51.479589+08:00",
+      "samples": 51,
+      "sampled_device_memory_max_mib": 634.0,
+      "mean_device_utilization_pct": 61.88235294117647,
+      "sampled_temperature_max_c": 77.0,
+      "confirmation_samples_above_1500_mib": null
+    },
+    {
+      "phase": "inference_sensitivity",
+      "start": "2026-12-06T23:58:00.619519+08:00",
+      "end": "2026-12-07T00:08:52.009717+08:00",
+      "samples": 325,
+      "sampled_device_memory_max_mib": 816.0,
+      "mean_device_utilization_pct": 76.2523076923077,
+      "sampled_temperature_max_c": 81.0,
+      "confirmation_samples_above_1500_mib": null
+    },
+    {
+      "phase": "inference_cuda_graphs",
+      "start": "2026-12-07T00:11:03.134439+08:00",
+      "end": "2026-12-07T00:30:17.554837+08:00",
+      "samples": 575,
+      "sampled_device_memory_max_mib": 1342.0,
+      "mean_device_utilization_pct": 76.00173913043479,
+      "sampled_temperature_max_c": 82.0,
+      "confirmation_samples_above_1500_mib": null
+    },
+    {
+      "phase": "inference_cuda_graphs_bulk",
+      "start": "2026-12-07T00:30:27.584776+08:00",
+      "end": "2026-12-07T00:35:54.330534+08:00",
+      "samples": 163,
+      "sampled_device_memory_max_mib": 1406.0,
+      "mean_device_utilization_pct": 93.83435582822086,
+      "sampled_temperature_max_c": 82.0,
+      "confirmation_samples_above_1500_mib": null
+    }
+  ],
+  "source": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\continuous_gpu_20261206_attempt2.csv",
+  "sha256": "e24cdfe48dc3e31660c2805de3bd61d6fabe3a85a572de4d7604fdefc7854349",
+  "scope": "Whole-device two-second samples, not allocator peaks; no claim about events between samples. The 1500 MiB check applies only to the restarted BF16 confirmation."
+}

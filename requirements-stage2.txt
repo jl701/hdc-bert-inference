@@ -1,0 +1,18 @@
+# Install only into the isolated outputs/stage2_20261207/packages directory.
+# Existing torch 2.10.0+cu128, transformers 4.57.6, numpy 2.2.6 remain unchanged.
+onnx==1.19.1
+onnxruntime-gpu==1.23.2
+triton-windows==3.6.0.post26
+fastapi==0.115.12
+uvicorn==0.34.3
+starlette==0.46.2
+ml_dtypes==0.5.4
+coloredlogs==15.0.1
+humanfriendly==10.0
+flatbuffers==25.12.19
+protobuf==6.33.0
+
+# NVIDIA bindings and shared libraries are in isolated trt_packages.
+# Explicit CUDA 12 wheels avoid the default CUDA 13 metapackage.
+tensorrt-rtx-cu12-bindings==1.7.1.116
+tensorrt-rtx-cu12-libs==1.7.1.116

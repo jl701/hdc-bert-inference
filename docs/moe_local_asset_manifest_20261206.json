@@ -1,0 +1,40 @@
+{
+  "scope": "local-only asset integrity, no upload or new training",
+  "files": [
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\prepared_moe.pt",
+      "sha256": "cc1e814fd29c1f03da54decc8177c87e5893102ac06dc5197f98ec62c91b733b",
+      "bytes": 435835962
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\prepared_narrow.pt",
+      "sha256": "43176ca402579ddac1f5d09dc529de8ac9b773c63137ba6f8df4a376a4227827",
+      "bytes": 378984793
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\teacher_train_logits.pt",
+      "sha256": "d324e2773fcc5c72af7656d5027628b6deb0d39ce588e4264165930de9a22f4c",
+      "bytes": 1825668
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\conversion.json",
+      "sha256": "a147e1e7b1d17000bc741226bfd7da0fd4ce72c811281cbc485021e068566b5b",
+      "bytes": 389876
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205\\outputs\\moe_agnews_20261205\\indices.json",
+      "sha256": "d19156d2bac80aaae0b1a4b9156cec09ef3fa90440bc073d8d1989ee9487a306",
+      "bytes": 220936
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\latency_20261108\\stage1_best.pt",
+      "sha256": "7296eb9a7f76696c2ae2324423bd9d3a4757582ab424db810be3fe0ba6256c86",
+      "bytes": 438106713
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\latency_20261108\\data.pt",
+      "sha256": "31637f626bbe00cd42666cf75af27cc82b14d6f36cb419cff5332d85e4589ac8",
+      "bytes": 293789980
+    }
+  ]
+}

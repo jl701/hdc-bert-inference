@@ -1,0 +1,660 @@
+{
+  "date_asia_shanghai": "2026-12-05",
+  "status": "planning_only; no MoE development, training, full-model inference experiment, or service implementation",
+  "base_sha": "ded91979c47b26b4c8fc6e5aac3813949f26b531",
+  "github_repository": "GaGaSenorita/token-level-mixture-of-depth",
+  "remote_latency_branch_sha_confirmed_via_github": "ded91979c47b26b4c8fc6e5aac3813949f26b531",
+  "worktrees": [
+    {
+      "path": "C:\\Msc_DSML\\NLP\\token-level-mixture-of-depth",
+      "branch": "codex/readme-readiness",
+      "head_before_plan_commit": "957e8350d03be6ab516e3973cd39ec0eda49ab4f",
+      "status_at_inventory": "?? \"COMP0087_SNLP (3).pdf\"\n?? COMP0087_SNLP.zip\n?? COMP0087_SNLP_final.pdf\n?? HDC-BERT_Review_Notes.pdf\n?? _latex_build_20260416/\n?? discussion_and_results.md\n?? main.py\n?? main.tex\n?? related_work_and_methodology.md\n?? results_discussion_package/\n?? results_discussion_section.tex\n?? section5_results_discussion.tex\n?? tmp_page_4.png\n?? tmp_page_5.png\n?? tmp_page_6.png\n?? tmp_page_7.png\n?? tmp_page_8.png\n?? tmp_page_9.png"
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108",
+      "branch": "codex/latency-20261108",
+      "head_before_plan_commit": "ded91979c47b26b4c8fc6e5aac3813949f26b531",
+      "status_at_inventory": ""
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-moe-20261205",
+      "branch": "codex/hdc-moe-20261205",
+      "head_before_plan_commit": "ded91979c47b26b4c8fc6e5aac3813949f26b531",
+      "status_at_inventory": "?? docs/fixed_parameter_moe_plan_20261205.md"
+    }
+  ],
+  "additional_applicable_disk_agents_files": [],
+  "assets": [
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\latency_20261108\\stage1_best.pt",
+      "bytes": 438106713,
+      "sha256": "7296eb9a7f76696c2ae2324423bd9d3a4757582ab424db810be3fe0ba6256c86"
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\latency_20261108\\stage2_best.pt",
+      "bytes": 438106713,
+      "sha256": "f5cbe8bd75b9ec8e55dfbbadac16163f174dd4cdf219b6d21a87efb66b10df23"
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\latency_20261108\\stage3_best.pt",
+      "bytes": 438106713,
+      "sha256": "e39568294a884c8466aee7fc6c36d33bea6856217df186c2c6048006ebcf7436"
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\latency_20261108\\data.pt",
+      "bytes": 293789980,
+      "sha256": "31637f626bbe00cd42666cf75af27cc82b14d6f36cb419cff5332d85e4589ac8"
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\comparator_audit_20261109\\router_best.pt",
+      "bytes": 438051289,
+      "sha256": "3250ba4057d3bfa7b0b9ee78016e2d04051eb685196fb354eeb8c2f57d5e9704"
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\comparator_audit_20261109\\deebert_best.pt",
+      "bytes": 438162304,
+      "sha256": "ad938bf1a1f82729b6870e47da06a2bbf25bbff4a353c26d7d7cf59445d831c6"
+    },
+    {
+      "path": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\outputs\\latency_20261108\\split_indices.json",
+      "bytes": 1448936,
+      "sha256": "a866b46b51c32067f27261ce01ce4d289b7830b824d98e9239a5d3d731a26079"
+    }
+  ],
+  "dataset_manifest": {
+    "dataset_revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+    "counts": {
+      "train": 114000,
+      "validation": 6000,
+      "test": 7600
+    },
+    "train_indices_sha256": "0873323bdd9bc66d662bf913a0b21df5f0b3bc870ef6dc290bc193831f357ff3",
+    "validation_indices_sha256": "0f71cef6d869a30e9f67f348bb5055ddf2fd124bba627705698d6ce72c5beaf4",
+    "tokenized_test_sha256": "e96bcd69e8d7579217a7e1b0c2af2299ef0c5ccaa1f9d7a7a87f238110c957fd"
+  },
+  "train_label_counts": [
+    28500,
+    28500,
+    28500,
+    28500
+  ],
+  "validation_label_counts": [
+    1500,
+    1500,
+    1500,
+    1500
+  ],
+  "valid_lengths_measured": {
+    "train_mean": 52.814674377441406,
+    "validation_mean": 52.994998931884766,
+    "validation_p50": 51,
+    "validation_p95": 82
+  },
+  "checkpoint_parameter_inventory": {
+    "bert": 109482240,
+    "unused_pooler": 590592,
+    "classifier": 3076,
+    "hdc_offramps": 18456,
+    "hdc_attention_routers": 4614,
+    "proposed_dense_without_pooler_and_hdc_modules": 108894724
+  },
+  "environment_observed": {
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "vram_mib": 8151,
+    "compute_capability": [
+      12,
+      0
+    ],
+    "driver": "610.74",
+    "historical_driver": "610.60",
+    "platform": "Windows WDDM",
+    "python": "3.13.11",
+    "interpreter": "C:\\Msc_DSML\\NLP\\hdc-latency-20261108\\.venv\\Scripts\\python.exe",
+    "torch": "2.10.0+cu128",
+    "torch_cuda_runtime": "12.8",
+    "transformers": "4.57.6",
+    "datasets": "5.0.0",
+    "torch_cuda_available": true,
+    "triton_installed": false,
+    "megablocks_installed": false,
+    "deepspeed_installed": false,
+    "system_memory_total_bytes": 16866033664,
+    "system_memory_available_bytes_at_probe": 2633678848,
+    "cpu_logical_processors": 16,
+    "disk_free_bytes_at_probe": 231245393920,
+    "root_path_python_alias_working": false
+  },
+  "grouped_mm_capability_probe": {
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "input_shape": [
+      96,
+      768
+    ],
+    "intermediate": 1536,
+    "output_shape": [
+      96,
+      768
+    ],
+    "cases": [
+      {
+        "experts": 2,
+        "token_counts": [
+          32,
+          64
+        ],
+        "max_abs_diff": 0.0
+      },
+      {
+        "experts": 3,
+        "token_counts": [
+          32,
+          0,
+          64
+        ],
+        "max_abs_diff": 0.0
+      }
+    ],
+    "reference": "two successive per-expert matmuls; no GELU or bias in this operator availability probe",
+    "scope": "forward availability/numerical check only; no throughput, gradient, dispatch, or complete-model claim"
+  },
+  "historical_timing_recomputation": {
+    "csv_files": 63,
+    "timed_batch_calls": 32256,
+    "p50_p95_match_tolerance_ms": 1e-09,
+    "all_match": true,
+    "new_physical_timing": false,
+    "rows": [
+      {
+        "variant": "dense",
+        "batch_size": 1,
+        "accuracy_recorded": 0.9463157894736842,
+        "p50_ms_recomputed": 8.05795,
+        "p95_ms_recomputed": 9.388741666666666
+      },
+      {
+        "variant": "dense",
+        "batch_size": 8,
+        "accuracy_recorded": 0.9463157894736842,
+        "p50_ms_recomputed": 37.94513333333334,
+        "p95_ms_recomputed": 45.17163333333334
+      },
+      {
+        "variant": "dense",
+        "batch_size": 32,
+        "accuracy_recorded": 0.9463157894736842,
+        "p50_ms_recomputed": 149.12044999999998,
+        "p95_ms_recomputed": 151.17255
+      },
+      {
+        "variant": "deebert",
+        "batch_size": 1,
+        "accuracy_recorded": 0.9389473684210526,
+        "p50_ms_recomputed": 2.4671,
+        "p95_ms_recomputed": 11.410758333333332
+      },
+      {
+        "variant": "deebert",
+        "batch_size": 8,
+        "accuracy_recorded": 0.9460526315789474,
+        "p50_ms_recomputed": 40.183600000000006,
+        "p95_ms_recomputed": 46.70163333333334
+      },
+      {
+        "variant": "deebert",
+        "batch_size": 32,
+        "accuracy_recorded": 0.9461842105263157,
+        "p50_ms_recomputed": 151.71385,
+        "p95_ms_recomputed": 153.77935
+      },
+      {
+        "variant": "router_loop",
+        "batch_size": 1,
+        "accuracy_recorded": 0.9465789473684211,
+        "p50_ms_recomputed": 12.591083333333335,
+        "p95_ms_recomputed": 15.835313333333332
+      },
+      {
+        "variant": "router_loop",
+        "batch_size": 8,
+        "accuracy_recorded": 0.9465789473684211,
+        "p50_ms_recomputed": 73.7702,
+        "p95_ms_recomputed": 80.023225
+      },
+      {
+        "variant": "router_loop",
+        "batch_size": 32,
+        "accuracy_recorded": 0.9465789473684211,
+        "p50_ms_recomputed": 291.16243333333335,
+        "p95_ms_recomputed": 313.77021666666667
+      },
+      {
+        "variant": "router_batched",
+        "batch_size": 1,
+        "accuracy_recorded": 0.9465789473684211,
+        "p50_ms_recomputed": 15.851266666666668,
+        "p95_ms_recomputed": 18.936561666666663
+      },
+      {
+        "variant": "router_batched",
+        "batch_size": 8,
+        "accuracy_recorded": 0.9465789473684211,
+        "p50_ms_recomputed": 41.94155,
+        "p95_ms_recomputed": 45.267066666666665
+      },
+      {
+        "variant": "router_batched",
+        "batch_size": 32,
+        "accuracy_recorded": 0.9465789473684211,
+        "p50_ms_recomputed": 149.27393333333333,
+        "p95_ms_recomputed": 155.97235
+      },
+      {
+        "variant": "hdc_loop",
+        "batch_size": 1,
+        "accuracy_recorded": 0.9394736842105263,
+        "p50_ms_recomputed": 2.368316666666667,
+        "p95_ms_recomputed": 12.374688333333333
+      },
+      {
+        "variant": "hdc_loop",
+        "batch_size": 8,
+        "accuracy_recorded": 0.9457894736842105,
+        "p50_ms_recomputed": 55.01408333333333,
+        "p95_ms_recomputed": 61.2871
+      },
+      {
+        "variant": "hdc_loop",
+        "batch_size": 32,
+        "accuracy_recorded": 0.9468421052631579,
+        "p50_ms_recomputed": 222.79791666666665,
+        "p95_ms_recomputed": 241.6450583333333
+      },
+      {
+        "variant": "hdc_batched",
+        "batch_size": 1,
+        "accuracy_recorded": 0.9394736842105263,
+        "p50_ms_recomputed": 2.380483333333333,
+        "p95_ms_recomputed": 14.51357
+      },
+      {
+        "variant": "hdc_batched",
+        "batch_size": 8,
+        "accuracy_recorded": 0.9457894736842105,
+        "p50_ms_recomputed": 41.61043333333333,
+        "p95_ms_recomputed": 45.911725
+      },
+      {
+        "variant": "hdc_batched",
+        "batch_size": 32,
+        "accuracy_recorded": 0.9468421052631579,
+        "p50_ms_recomputed": 152.93291666666667,
+        "p95_ms_recomputed": 158.73114999999999
+      },
+      {
+        "variant": "hdc_exitonly",
+        "batch_size": 1,
+        "accuracy_recorded": 0.9381578947368421,
+        "p50_ms_recomputed": 2.3756999999999997,
+        "p95_ms_recomputed": 10.061079999999999
+      },
+      {
+        "variant": "hdc_exitonly",
+        "batch_size": 8,
+        "accuracy_recorded": 0.9452631578947368,
+        "p50_ms_recomputed": 41.855,
+        "p95_ms_recomputed": 46.38644166666666
+      },
+      {
+        "variant": "hdc_exitonly",
+        "batch_size": 32,
+        "accuracy_recorded": 0.9463157894736842,
+        "p50_ms_recomputed": 150.35103333333333,
+        "p95_ms_recomputed": 152.01
+      }
+    ]
+  },
+  "historical_semantic_records": {
+    "protocol_sha256": "cb01ec76f42c563523bc7c61653bdea7ef3f044b7f949d8c0db2c544b5c397e9",
+    "samples": 7600,
+    "prediction_disagreements": 416,
+    "query_correct_legacy_wrong": 316,
+    "legacy_correct_query_wrong": 79,
+    "scope": "New validation-selected Router weights, full test; K-by-K versus full-K/V query semantics. Not historical checkpoints and not a timing comparison.",
+    "rows": [
+      {
+        "variant": "router_loop",
+        "batch_size": 32,
+        "samples": 7600,
+        "correct": 7194,
+        "accuracy": 0.9465789473684211
+      },
+      {
+        "variant": "router_legacy",
+        "batch_size": 32,
+        "samples": 7600,
+        "correct": 6957,
+        "accuracy": 0.9153947368421053
+      }
+    ]
+  },
+  "historical_padding_attribution": {
+    "analysis": "matrix FLOPs attribution at recorded paths; analytical counterfactual only",
+    "source_protocol_sha256": "50246081ff4fcf8e8364e79f5b3627b67850a9917cba9fc941ba789036220ea2",
+    "rows": [
+      {
+        "variant": "router_loop",
+        "batch_size": 1,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 19.149588096,
+        "all_valid_queries_counterfactual_gflops_per_text": 19.85745408,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 22.349617152,
+        "total_saved_percent_of_dense": 14.309002834284922,
+        "learned_gates_extra_saved_percent_of_dense": 3.167574243611037,
+        "pad_query_omission_saved_percent_of_dense": 11.151986020203731,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": -0.010557429529845222,
+        "learned_gates_fraction_of_total_saved_percent": 22.13693211396539,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "router_loop",
+        "batch_size": 8,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 19.149588096,
+        "all_valid_queries_counterfactual_gflops_per_text": 19.85745408,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 22.349617152,
+        "total_saved_percent_of_dense": 14.309002834284922,
+        "learned_gates_extra_saved_percent_of_dense": 3.167574243611037,
+        "pad_query_omission_saved_percent_of_dense": 11.151986020203731,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": -0.010557429529845222,
+        "learned_gates_fraction_of_total_saved_percent": 22.13693211396539,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "router_loop",
+        "batch_size": 32,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 19.149588096,
+        "all_valid_queries_counterfactual_gflops_per_text": 19.85745408,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 22.349617152,
+        "total_saved_percent_of_dense": 14.309002834284922,
+        "learned_gates_extra_saved_percent_of_dense": 3.167574243611037,
+        "pad_query_omission_saved_percent_of_dense": 11.151986020203731,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": -0.010557429529845222,
+        "learned_gates_fraction_of_total_saved_percent": 22.13693211396539,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "router_batched",
+        "batch_size": 1,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 19.149588096,
+        "all_valid_queries_counterfactual_gflops_per_text": 19.85745408,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 22.349617152,
+        "total_saved_percent_of_dense": 14.309002834284922,
+        "learned_gates_extra_saved_percent_of_dense": 3.167574243611037,
+        "pad_query_omission_saved_percent_of_dense": 11.151986020203731,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": -0.010557429529845222,
+        "learned_gates_fraction_of_total_saved_percent": 22.13693211396539,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "router_batched",
+        "batch_size": 8,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 19.735440384,
+        "all_valid_queries_counterfactual_gflops_per_text": 20.756944896,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 22.349617152,
+        "total_saved_percent_of_dense": 11.687418155864501,
+        "learned_gates_extra_saved_percent_of_dense": 4.571050813403207,
+        "pad_query_omission_saved_percent_of_dense": 7.126924771991139,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": -0.010557429529845222,
+        "learned_gates_fraction_of_total_saved_percent": 39.11086907684183,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "router_batched",
+        "batch_size": 32,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 20.2231296,
+        "all_valid_queries_counterfactual_gflops_per_text": 21.5950848,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 22.349617152,
+        "total_saved_percent_of_dense": 9.505095746813044,
+        "learned_gates_extra_saved_percent_of_dense": 6.139255244829265,
+        "pad_query_omission_saved_percent_of_dense": 3.3763979315136248,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": -0.010557429529845222,
+        "learned_gates_fraction_of_total_saved_percent": 64.58909419074175,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "hdc_loop",
+        "batch_size": 1,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 6.843515496,
+        "all_valid_queries_counterfactual_gflops_per_text": 6.910398312,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 7.096467048,
+        "total_saved_percent_of_dense": 69.37648663608816,
+        "learned_gates_extra_saved_percent_of_dense": 0.29928869318542667,
+        "pad_query_omission_saved_percent_of_dense": 0.8326244642585646,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": 68.24457347864416,
+        "learned_gates_fraction_of_total_saved_percent": 0.43139788089203,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "hdc_loop",
+        "batch_size": 8,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 17.637622032,
+        "all_valid_queries_counterfactual_gflops_per_text": 18.031427472,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 18.972818832,
+        "total_saved_percent_of_dense": 21.074781766728094,
+        "learned_gates_extra_saved_percent_of_dense": 1.762209227358369,
+        "pad_query_omission_saved_percent_of_dense": 4.212558722265096,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": 15.10001381710463,
+        "learned_gates_fraction_of_total_saved_percent": 8.361696205748922,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "hdc_loop",
+        "batch_size": 32,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 20.582985216,
+        "all_valid_queries_counterfactual_gflops_per_text": 21.102392832,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 22.348474368,
+        "total_saved_percent_of_dense": 7.894805937124459,
+        "learned_gates_extra_saved_percent_of_dense": 2.3242566016239197,
+        "pad_query_omission_saved_percent_of_dense": 5.5759930101018655,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": -0.005443674601326442,
+        "learned_gates_fraction_of_total_saved_percent": 29.44032595778394,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "hdc_batched",
+        "batch_size": 1,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 6.843515496,
+        "all_valid_queries_counterfactual_gflops_per_text": 6.910398312,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 7.096467048,
+        "total_saved_percent_of_dense": 69.37648663608816,
+        "learned_gates_extra_saved_percent_of_dense": 0.29928869318542667,
+        "pad_query_omission_saved_percent_of_dense": 0.8326244642585646,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": 68.24457347864416,
+        "learned_gates_fraction_of_total_saved_percent": 0.43139788089203,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "hdc_batched",
+        "batch_size": 8,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 17.84669736,
+        "all_valid_queries_counterfactual_gflops_per_text": 18.392339856,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 18.972818832,
+        "total_saved_percent_of_dense": 20.139206899568876,
+        "learned_gates_extra_saved_percent_of_dense": 2.441653018531313,
+        "pad_query_omission_saved_percent_of_dense": 2.597540063932934,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": 15.10001381710463,
+        "learned_gates_fraction_of_total_saved_percent": 12.123878714328029,
+        "repeat_costs_identical": true
+      },
+      {
+        "variant": "hdc_batched",
+        "batch_size": 32,
+        "dense_matmul_gflops_per_text": 22.347257856,
+        "actual_matmul_gflops_per_text": 21.035956224,
+        "all_valid_queries_counterfactual_gflops_per_text": 21.971208192,
+        "all_padded_queries_same_exit_counterfactual_gflops_per_text": 22.348474368,
+        "total_saved_percent_of_dense": 5.867841327332828,
+        "learned_gates_extra_saved_percent_of_dense": 4.185086036177342,
+        "pad_query_omission_saved_percent_of_dense": 1.6881989657568124,
+        "early_exit_net_head_router_overhead_saved_percent_of_dense": -0.005443674601326442,
+        "learned_gates_fraction_of_total_saved_percent": 71.32241317915175,
+        "repeat_costs_identical": true
+      }
+    ],
+    "definitions": {
+      "all_valid_queries": "Force every non-PAD query to be kept in each actually visited routed layer; full padded K/V, FFN, heads and router projections retained.",
+      "all_padded_queries": "Same visited layers/heads/routers but attention also computes PAD query rows, matching dense per-layer attention shapes.",
+      "learned_gates_extra_saved": "All-valid-query counterfactual minus actual routed FLOPs; isolates arithmetic saved beyond simply omitting PAD query rows.",
+      "pad_query_omission_saved": "All-padded-query counterfactual minus all-valid-query counterfactual; only PAD query/output work, not PAD K/V or FFN.",
+      "early_exit_net_head_router_overhead_saved": "Dense full-model FLOPs minus same-exit all-padded-query counterfactual. Includes early-exit savings net of added off-ramp/router work; can be negative for standalone routing.",
+      "denominator": "All three component percentages use full Dense FLOPs as denominator and sum to total savings. Gate fraction of total uses total saved FLOPs instead.",
+      "batch_padding": "Batched costs use B times maximum kept/valid query count and include dummy rows, including empty-query samples when other samples retain queries."
+    },
+    "limitations": [
+      "No counterfactual model inference was run; these values describe matrix shapes only.",
+      "Observed early-exit paths are held fixed. No counterfactual prediction, accuracy or latency is asserted.",
+      "This decomposition measures this implementation's operations, not the best achievable padding-aware dense baseline.",
+      "Softmax, LayerNorm, gather/scatter, control flow and memory movement remain excluded, as in the primary FLOPs protocol."
+    ]
+  },
+  "historical_independent_audit_record": {
+    "passed": true,
+    "protocol_sha256": "50246081ff4fcf8e8364e79f5b3627b67850a9917cba9fc941ba789036220ea2",
+    "primary_quality_evaluations": 21,
+    "test_samples_per_evaluation": 7600,
+    "timing_json_csv_pairs": 63,
+    "raw_timed_calls_verified": 32256,
+    "source_data_checkpoint_files_hashed": 13,
+    "shared_backbone_tensors_verified": 201,
+    "independently_recomputed": [
+      "full-test labels, predictions and accuracy",
+      "quality and timing executed-shape matrix FLOPs",
+      "timing groups, repetitions and weighted FLOPs",
+      "raw latency mean/P50/P95/min/max",
+      "summary means and reductions",
+      "throughput arithmetic and memory arithmetic",
+      "checkpoint/backbone identity",
+      "semantic paired disagreements"
+    ],
+    "loop_batched_prediction_differences": [
+      {
+        "family": "router",
+        "batch_size": 1,
+        "full_test_prediction_disagreements": 0
+      },
+      {
+        "family": "router",
+        "batch_size": 8,
+        "full_test_prediction_disagreements": 0
+      },
+      {
+        "family": "router",
+        "batch_size": 32,
+        "full_test_prediction_disagreements": 0
+      },
+      {
+        "family": "hdc",
+        "batch_size": 1,
+        "full_test_prediction_disagreements": 0
+      },
+      {
+        "family": "hdc",
+        "batch_size": 8,
+        "full_test_prediction_disagreements": 0
+      },
+      {
+        "family": "hdc",
+        "batch_size": 32,
+        "full_test_prediction_disagreements": 0
+      }
+    ],
+    "semantic_counts": {
+      "samples": 7600,
+      "prediction_disagreements": 416,
+      "query_correct_legacy_wrong": 316,
+      "legacy_correct_query_wrong": 79
+    },
+    "limitations": [
+      "Timed routes omit predictions/correct counts; timed_inputs_accuracy is checked only as an aggregate of timing JSONs.",
+      "Throughput arithmetic is verified from its saved elapsed window; the physical elapsed window cannot be independently replayed from artifacts.",
+      "This is an artifact audit, not a new latency measurement or uncertainty estimate."
+    ],
+    "completed_at": "2026-11-09 10:48:36"
+  },
+  "proposed_budget_arithmetic_not_experimental_results": {
+    "dense_matmul_flops_per_text": 22347257856,
+    "sequence_length": 128,
+    "replaced_layers_1_based": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "all_positions_computed": true,
+    "no_dispatch_padding_assumed": true,
+    "proposals": [
+      {
+        "experts": 2,
+        "top_k": 1,
+        "expert_intermediate": 1536,
+        "total_parameters_proposed": 108903952,
+        "router_parameters": 9228,
+        "active_ffn_matrices_per_token_per_moe_layer": 2359296,
+        "ideal_full_model_matmul_flops_per_text": 18725738496,
+        "ideal_reduction_percent": 16.205654328312413
+      },
+      {
+        "experts": 4,
+        "top_k": 2,
+        "expert_intermediate": 768,
+        "total_parameters_proposed": 108913180,
+        "router_parameters": 18456,
+        "active_ffn_matrices_per_token_per_moe_layer": 2359296,
+        "ideal_full_model_matmul_flops_per_text": 18728097792,
+        "ideal_reduction_percent": 16.19509689878257
+      },
+      {
+        "experts": 4,
+        "top_k": 1,
+        "expert_intermediate": 768,
+        "total_parameters_proposed": 108913180,
+        "router_parameters": 18456,
+        "active_ffn_matrices_per_token_per_moe_layer": 1179648,
+        "ideal_full_model_matmul_flops_per_text": 16916158464,
+        "ideal_reduction_percent": 24.303202777703703
+      },
+      {
+        "experts": 8,
+        "top_k": 1,
+        "expert_intermediate": 384,
+        "total_parameters_proposed": 108931636,
+        "router_parameters": 36912,
+        "active_ffn_matrices_per_token_per_moe_layer": 589824,
+        "ideal_full_model_matmul_flops_per_text": 16014907392,
+        "ideal_reduction_percent": 28.336140858104574
+      }
+    ],
+    "narrow_1536_total_params": 94729732,
+    "narrow_768_total_params": 87647236
+  },
+  "limitations": [
+    "No new model quality evaluation performed.",
+    "Historical quality and semantic evidence are read from preserved records, not a new checkpoint replay.",
+    "Current raw timing recomputation verifies recorded elapsed values, not their physical reproducibility.",
+    "Grouped GEMM availability does not demonstrate a complete efficient backend or backward support.",
+    "No remote GPU allocation, dependency installation, service, or CV changes."
+  ]
+}
